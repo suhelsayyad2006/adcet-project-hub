@@ -4,6 +4,7 @@
   "description": "ADCET Project Hub - Capstone Project Registration, OBE Rubrics & Attainment Analytics Portal",
   "main": "server.js",
   "scripts": {
+    "build": "echo 'Build successful'",
     "start": "node server.js"
   },
   "engines": {
