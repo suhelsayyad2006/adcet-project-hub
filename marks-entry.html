@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>In-Semester Evaluation & Marks Entry - ADCETProject Hub</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0f7ff',
+              100: '#e0effe',
+              500: '#0284c7',
+              600: '#0369a1',
+              700: '#075985',
+              800: '#0c4a6e',
+              900: '#082f49'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col font-sans antialiased">
+
+  <!-- Top Institutional Header -->
+  <header class="bg-gradient-to-r from-slate-900 via-sky-900 to-slate-900 text-white shadow-lg sticky top-0 z-40 border-b border-sky-800/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        
+        <!-- Logo and System Title -->
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-sky-500/20 border border-sky-400/40 flex items-center justify-center text-sky-400 text-xl font-bold shadow-inner">
+            <i class="fa-solid fa-square-poll-vertical"></i>
+          </div>
+          <div>
+            <h1 class="text-base sm:text-lg font-bold tracking-tight text-white flex items-center gap-2">
+              ADCETProject Hub
+              <span class="text-xs bg-sky-500/20 text-sky-300 font-medium px-2 py-0.5 rounded-full border border-sky-400/30">Marks Entry Portal</span>
+            </h1>
+          </div>
+        </div>
+
+        <!-- Mode Indicator -->
+        <div class="flex items-center gap-3">
+          <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-sky-800/50 text-sky-200 border border-sky-700/60 text-xs font-semibold">
+            <i class="fa-solid fa-pen-ruler text-sky-400"></i>
+            <span>Guide Evaluation Sheet</span>
+          </span>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Notification Toast Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Main Container -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
+
+    <!-- ========================================== -->
+    <!-- SECTION 1: PROJECT SELECTION & CADENCE      -->
+    <!-- ========================================== -->
+    <div class="bg-white rounded-2xl p-6 shadow-xs border border-slate-200/80 space-y-4">
+      
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-3">
+        <div>
+          <h2 class="text-lg font-extrabold text-slate-900 flex items-center gap-2">
+            <i class="fa-solid fa-filter text-sky-600 text-sm"></i>
+            Select Project for Marks Entry
+          </h2>
+          <p class="text-xs text-slate-500">Filter by Academic Year, Semester, and Department to load registered project groups</p>
+        </div>
+        <span id="available-projects-count" class="text-xs font-bold px-3 py-1 rounded-full bg-sky-50 text-sky-800 border border-sky-200 w-fit">
+          Loading projects...
+        </span>
+      </div>
+
+      <!-- Filters Row -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        
+        <!-- Filter Academic Year -->
+        <div>
+          <label for="marks-filter-year" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
+            Academic Year
+          </label>
+          <div class="relative">
+            <select id="marks-filter-year" onchange="handleFilterChange()" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-900 focus:ring-2 focus:ring-sky-500 focus:bg-white outline-none cursor-pointer">
+              <option value="">All Academic Years</option>
+              <option value="2026-27" selected>2026-27</option>
+              <option value="2027-28">2027-28</option>
+              <option value="2028-29">2028-29</option>
+              <option value="2029-30">2029-30</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Filter Semester -->
+        <div>
+          <label for="marks-filter-sem" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
+            Semester
+          </label>
+          <div class="relative">
+            <select id="marks-filter-sem" onchange="handleFilterChange()" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-900 focus:ring-2 focus:ring-sky-500 focus:bg-white outline-none cursor-pointer">
+              <option value="">All Semesters</option>
+              <option value="Odd">Odd Semester</option>
+              <option value="Even">Even Semester</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Filter Department -->
+        <div>
+          <label for="marks-filter-dept" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
+            Department
+          </label>
+          <div class="relative">
+            <select id="marks-filter-dept" onchange="handleFilterChange()" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-900 focus:ring-2 focus:ring-sky-500 focus:bg-white outline-none cursor-pointer">
+              <option value="">All 10 Departments</option>
+              <option value="Computer Science and Engineering">Computer Science and Engineering</option>
+              <option value="Mechanical Engineering">Mechanical Engineering</option>
+              <option value="Aeronautical Engineering">Aeronautical Engineering</option>
+              <option value="Civil Engineering">Civil Engineering</option>
+              <option value="Electrical Engineering">Electrical Engineering</option>
+              <option value="Computer Science and Engineering (IOTCSBT)">Computer Science and Engineering (IOTCSBT)</option>
+              <option value="Artificial Intelligence and Data Science">Artificial Intelligence and Data Science</option>
+              <option value="Food Technology">Food Technology</option>
+              <option value="Robotics and Artificial Intelligence">Robotics and Artificial Intelligence</option>
+              <option value="Electronics and Telecommunication Engineering">Electronics and Telecommunication Engineering</option>
+            </select>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Populated Project ID Selector -->
+      <div class="pt-2 border-t border-slate-100">
+        <label for="marks-project-id" class="block text-xs font-bold uppercase tracking-wider text-slate-800 mb-1.5">
+          Select Project Group ID <span class="text-rose-500">*</span>
+        </label>
+        <div class="relative">
+          <select id="marks-project-id" onchange="handleProjectSelectChange(this.value)" class="w-full bg-sky-50/50 border-2 border-sky-300 text-sky-950 font-bold rounded-xl px-4 py-2.5 text-sm focus:ring-2 focus:ring-sky-500 focus:border-sky-500 focus:bg-white outline-none cursor-pointer transition">
+            <option value="" disabled selected>-- Select Registered Project ID --</option>
+          </select>
+          <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-sky-700">
+            <i class="fa-solid fa-diagram-project text-sm"></i>
+          </div>
+        </div>
+        <p class="text-xs text-slate-500 mt-1">
+          Displays all projects registered in <code>index.html</code> matching your chosen session and department.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- ========================================== -->
+    <!-- PROMPT: WHEN NO PROJECT IS SELECTED        -->
+    <!-- ========================================== -->
+    <div id="no-project-selected-prompt" class="bg-white rounded-3xl p-12 text-center border border-dashed border-slate-300 shadow-xs">
+      <div class="w-16 h-16 rounded-2xl bg-sky-50 text-sky-600 flex items-center justify-center text-2xl mx-auto mb-3 shadow-2xs">
+        <i class="fa-solid fa-clipboard-question"></i>
+      </div>
+      <h3 class="text-base font-bold text-slate-900">No Project Group Selected</h3>
+      <p class="text-xs text-slate-500 max-w-md mx-auto mt-1">
+        Please choose a registered <strong>Project Group ID</strong> from the dropdown above. The portal will automatically load the project's exact registered team members, rubrics criteria, and bitwise scoring sheets.
+      </p>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- MARKS ENTRY MAIN WORKSPACE (WHEN SELECTED) -->
+    <!-- ========================================== -->
+    <div id="marks-entry-container" class="hidden space-y-6">
+
+      <!-- Project Overview Banner -->
+      <div class="bg-white rounded-2xl p-6 shadow-xs border border-slate-200/80 space-y-4">
+        
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-700 flex items-center justify-center text-lg font-black font-mono">
+              <i class="fa-solid fa-folder-open"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <h3 id="overview-project-id" class="font-black text-slate-900 text-lg font-mono">PRJ-000</h3>
+                <span id="overview-term" class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700">AY 2026-27</span>
+              </div>
+              <h4 id="overview-project-title" class="font-extrabold text-slate-800 text-sm mt-0.5">Project Title</h4>
+            </div>
+          </div>
+
+          <div class="flex flex-col items-start sm:items-end gap-1">
+            <span id="overview-evaluation-status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 border border-amber-300">
+              <i class="fa-solid fa-clock text-amber-600"></i> Marks Not Yet Filled
+            </span>
+            <div class="text-[11px] text-slate-500">
+              Department: <strong id="overview-department" class="text-slate-700">Computer Science</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs pt-1">
+          <div>
+            <span class="text-slate-400 font-medium">Project Guide:</span>
+            <strong id="overview-guide-name" class="text-slate-800 ml-1">Dr. Rajesh Sharma</strong>
+          </div>
+          <div>
+            <span class="text-slate-400 font-medium">Guide Email:</span>
+            <span id="overview-guide-email" class="font-mono text-slate-700 ml-1">rsharma@adcet.in</span>
+          </div>
+          <div class="sm:text-right">
+            <span class="text-slate-400 font-medium">Group Members:</span>
+            <strong id="overview-member-count" class="text-sky-700 ml-1">4 Students</strong>
+          </div>
+        </div>
+
+        <!-- Student Chips Strip -->
+        <div class="pt-3 border-t border-slate-100">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Registered Student Team Members:</div>
+          <div id="overview-students-chips" class="flex flex-wrap gap-2">
+            <!-- Dynamically populated via JS -->
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Rubrics Scoring Guidelines Notice -->
+      <div class="bg-indigo-900 text-white rounded-2xl p-5 shadow-xs border border-indigo-800 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+            <h4 class="font-extrabold text-sm uppercase tracking-wider text-indigo-100">Bitwise Rubric Marks Allocation Rules</h4>
+          </div>
+          <p class="text-xs text-indigo-200">
+            For each of the first 5 parameters, select a <strong>Level 1 to 5</strong> bitwise score for each registered student. Converted marks are calculated automatically. For Viva Voce, enter direct marks out of 25.
+          </p>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" onclick="autoFillDemoScores()" class="text-xs bg-indigo-800/80 hover:bg-indigo-700 text-indigo-200 hover:text-white font-semibold px-3 py-2 rounded-xl border border-indigo-700 transition flex items-center gap-1.5 shadow-2xs" title="Auto-populate demonstration scores">
+            <i class="fa-solid fa-wand-magic-sparkles text-amber-300"></i> Auto-Fill Demo Scores
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic Scoring Matrix for 5 Parameters + Viva Voce -->
+      <form onsubmit="return handleSaveMarksSubmit(event)" class="space-y-6">
+        
+        <div id="parameters-scoring-container" class="space-y-6">
+          <!-- Injected dynamically via renderParametersScoringMatrix() in marks.js -->
+        </div>
+
+        <!-- SUMMARY MARKSHEET CARD (100 MARKS TOTAL) -->
+        <div id="marks-summary-card" class="bg-white rounded-2xl border border-slate-200/80 shadow-xs overflow-hidden">
+          
+          <div class="px-6 py-4 bg-slate-50/80 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="font-extrabold text-slate-900 text-base flex items-center gap-2">
+                <i class="fa-solid fa-award text-sky-600"></i>
+                Consolidated Student Evaluation Marksheet (100 Marks Scheme)
+              </h3>
+              <p class="text-xs text-slate-500">Live aggregated marks across Synopsis (10), Prog I (10), Prog II (15), Prog III (15), Report (25), and Viva Voce (25)</p>
+            </div>
+            <span class="text-xs font-bold px-3 py-1 rounded-full bg-sky-100 text-sky-900 border border-sky-300">
+              Total Max: 100 Marks
+            </span>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs">
+              <thead>
+                <tr class="bg-slate-100/90 text-slate-700 text-[11px] font-bold border-b border-slate-200">
+                  <th class="py-3 px-3">Student Name & URN</th>
+                  <th class="py-3 px-2 text-center" title="Synopsis Presentation (10 Marks)">Synopsis (10)</th>
+                  <th class="py-3 px-2 text-center" title="Progress Presentation I (10 Marks)">Prog I (10)</th>
+                  <th class="py-3 px-2 text-center" title="Progress Presentation II (15 Marks)">Prog II (15)</th>
+                  <th class="py-3 px-2 text-center" title="Progress Presentation III (15 Marks)">Prog III (15)</th>
+                  <th class="py-3 px-2 text-center" title="Project Work Report (25 Marks)">Report (25)</th>
+                  <th class="py-3 px-2 text-center bg-indigo-50/70 text-indigo-900" title="Viva Voce Examination (25 Marks)">Viva Voce (25)</th>
+                  <th class="py-3 px-3 text-center bg-slate-200/60 font-black">Total (100)</th>
+                  <th class="py-3 px-3 text-right">Attainment Band</th>
+                </tr>
+              </thead>
+              <tbody id="summary-marks-table-body" class="divide-y divide-slate-100">
+                <!-- Dynamically populated via renderSummaryTable() in marks.js -->
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+
+        <!-- SECTION: Research Paper Publication & Project Exhibition / Hackathons -->
+        <div class="bg-white rounded-2xl border border-slate-200/80 shadow-xs overflow-hidden" id="project-dissemination-card">
+          
+          <div class="px-6 py-4 bg-linear-to-r from-slate-50 to-indigo-50/40 border-b border-slate-200 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-xl bg-indigo-600 text-white flex items-center justify-center text-sm shadow-xs">
+                <i class="fa-solid fa-book-journal-whills"></i>
+              </span>
+              <div>
+                <h3 class="font-extrabold text-slate-900 text-base">Research Paper Publication & Project Exhibition / Hackathons</h3>
+                <p class="text-xs text-slate-500">Document scholarly research dissemination, technical publications, and exhibition/hackathon achievements</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-6 space-y-6">
+
+            <!-- 1. Paper Publication Section -->
+            <div class="border border-slate-200 rounded-xl p-5 bg-slate-50/40 space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-200">
+                <div>
+                  <h4 class="font-bold text-sm text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-newspaper text-indigo-600"></i>
+                    Paper Publication from Project Work
+                  </h4>
+                  <p class="text-xs text-slate-500">Has this capstone project resulted in a conference or journal paper submission?</p>
+                </div>
+                
+                <!-- Yes/No Radio Switch -->
+                <div class="flex items-center gap-4 bg-white px-3.5 py-1.5 rounded-xl border border-slate-300 shadow-2xs">
+                  <span class="text-xs font-bold text-slate-700">Publication:</span>
+                  <label class="inline-flex items-center gap-1.5 cursor-pointer text-xs font-bold text-slate-800">
+                    <input type="radio" name="paper_publication_radio" id="paper-pub-yes" value="Yes" class="text-indigo-600 focus:ring-indigo-500" onchange="togglePaperPublicationFields(true)">
+                    <span>Yes</span>
+                  </label>
+                  <label class="inline-flex items-center gap-1.5 cursor-pointer text-xs font-bold text-slate-800">
+                    <input type="radio" name="paper_publication_radio" id="paper-pub-no" value="No" checked class="text-indigo-600 focus:ring-indigo-500" onchange="togglePaperPublicationFields(false)">
+                    <span>No</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Collapsible Publication Fields -->
+              <div id="paper-publication-fields" class="hidden space-y-4 pt-1 animate-in fade-in duration-200">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  
+                  <!-- Publication Type (Journal / Conference) -->
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1.5">
+                      Publication Type <span class="text-rose-500">*</span>
+                    </label>
+                    <div class="flex items-center gap-4 bg-white px-4 py-2.5 rounded-xl border border-slate-300">
+                      <label class="inline-flex items-center gap-2 cursor-pointer text-xs font-bold text-slate-800">
+                        <input type="radio" name="publication_type_radio" id="pub-type-journal" value="Journal" checked class="text-indigo-600 focus:ring-indigo-500">
+                        <i class="fa-solid fa-book-bookmark text-indigo-600"></i> Journal
+                      </label>
+                      <label class="inline-flex items-center gap-2 cursor-pointer text-xs font-bold text-slate-800">
+                        <input type="radio" name="publication_type_radio" id="pub-type-conference" value="Conference" class="text-indigo-600 focus:ring-indigo-500">
+                        <i class="fa-solid fa-users-viewfinder text-purple-600"></i> Conference
+                      </label>
+                    </div>
+                  </div>
+
+                  <!-- Status (Accepted / Presented / Published) -->
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1.5">
+                      Publication Status <span class="text-rose-500">*</span>
+                    </label>
+                    <div class="flex items-center gap-4 bg-white px-4 py-2.5 rounded-xl border border-slate-300">
+                      <label class="inline-flex items-center gap-1.5 cursor-pointer text-xs font-bold text-slate-800">
+                        <input type="radio" name="publication_status_radio" id="pub-status-accepted" value="Accepted" checked class="text-indigo-600 focus:ring-indigo-500" onchange="toggleDoiField(false)">
+                        <span>Accepted</span>
+                      </label>
+                      <label class="inline-flex items-center gap-1.5 cursor-pointer text-xs font-bold text-slate-800">
+                        <input type="radio" name="publication_status_radio" id="pub-status-presented" value="Presented" class="text-indigo-600 focus:ring-indigo-500" onchange="toggleDoiField(false)">
+                        <span>Presented</span>
+                      </label>
+                      <label class="inline-flex items-center gap-1.5 cursor-pointer text-xs font-bold text-slate-800">
+                        <input type="radio" name="publication_status_radio" id="pub-status-published" value="Published" class="text-indigo-600 focus:ring-indigo-500" onchange="toggleDoiField(true)">
+                        <span class="text-emerald-700">Published</span>
+                      </label>
+                    </div>
+                  </div>
+
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  
+                  <!-- Paper Title -->
+                  <div>
+                    <label for="paper-title" class="block text-xs font-bold text-slate-700 mb-1.5">
+                      Paper Title <span class="text-rose-500">*</span>
+                    </label>
+                    <input type="text" id="paper-title" class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-xs text-slate-800 focus:ring-2 focus:ring-indigo-500 outline-none" placeholder="e.g., Deep Learning Architecture for Real-Time Edge Drone Diagnostics">
+                  </div>
+
+                  <!-- Conference / Journal Name -->
+                  <div>
+                    <label for="journal-conference-name" class="block text-xs font-bold text-slate-700 mb-1.5">
+                      Conference / Journal Name <span class="text-rose-500">*</span>
+                    </label>
+                    <input type="text" id="journal-conference-name" class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-xs text-slate-800 focus:ring-2 focus:ring-indigo-500 outline-none" placeholder="e.g., IEEE International Conference on Smart Computing / Elsevier Journal of Systems Architecture">
+                  </div>
+
+                </div>
+
+                <!-- DOI Details (Mandatory if Published) -->
+                <div id="doi-container" class="hidden">
+                  <label for="paper-doi" class="block text-xs font-bold text-slate-700 mb-1.5">
+                    DOI (Digital Object Identifier) / Publication URL <span class="text-rose-500">*</span>
+                  </label>
+                  <div class="relative">
+                    <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-slate-400">
+                      <i class="fa-solid fa-link text-xs"></i>
+                    </div>
+                    <input type="text" id="paper-doi" class="w-full bg-white border border-slate-300 rounded-xl pl-9 pr-3.5 py-2.5 text-xs text-slate-800 font-mono focus:ring-2 focus:ring-indigo-500 outline-none" placeholder="e.g., 10.1109/ICSC.2026.1042581 or https://doi.org/10.1016/j.sysarc.2026.103">
+                  </div>
+                  <p class="text-[11px] text-slate-500 mt-1">Provide the registered DOI string or permanent publisher URL.</p>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- 2. Project Exhibition / Hackathons Section -->
+            <div class="border border-slate-200 rounded-xl p-5 bg-slate-50/40 space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-200">
+                <div>
+                  <h4 class="font-bold text-sm text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-trophy text-amber-500"></i>
+                    Project Exhibition / Hackathons
+                  </h4>
+                  <p class="text-xs text-slate-500">Has the project participated in technical competitions, state/national hackathons, or project expos?</p>
+                </div>
+                
+                <!-- Yes/No Radio Switch -->
+                <div class="flex items-center gap-4 bg-white px-3.5 py-1.5 rounded-xl border border-slate-300 shadow-2xs">
+                  <span class="text-xs font-bold text-slate-700">Participation:</span>
+                  <label class="inline-flex items-center gap-1.5 cursor-pointer text-xs font-bold text-slate-800">
+                    <input type="radio" name="exhibition_radio" id="exhibition-yes" value="Yes" class="text-indigo-600 focus:ring-indigo-500" onchange="toggleExhibitionFields(true)">
+                    <span>Yes</span>
+                  </label>
+                  <label class="inline-flex items-center gap-1.5 cursor-pointer text-xs font-bold text-slate-800">
+                    <input type="radio" name="exhibition_radio" id="exhibition-no" value="No" checked class="text-indigo-600 focus:ring-indigo-500" onchange="toggleExhibitionFields(false)">
+                    <span>No</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Collapsible Exhibition Fields -->
+              <div id="exhibition-fields" class="hidden space-y-4 pt-1 animate-in fade-in duration-200">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  
+                  <!-- Contest / Event Details -->
+                  <div>
+                    <label for="contest-details" class="block text-xs font-bold text-slate-700 mb-1.5">
+                      Details of Contest / Event / Hackathon Name <span class="text-rose-500">*</span>
+                    </label>
+                    <textarea id="contest-details" rows="2" class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-xs text-slate-800 focus:ring-2 focus:ring-indigo-500 outline-none resize-none" placeholder="e.g., Smart India Hackathon (SIH 2026), National Level Project Expo ADCET, Maharashtra State Innovation Challenge..."></textarea>
+                  </div>
+
+                  <!-- Achievements / Awards / Position -->
+                  <div>
+                    <label for="contest-achievements" class="block text-xs font-bold text-slate-700 mb-1.5">
+                      Achievements / Awards / Position (if any)
+                    </label>
+                    <textarea id="contest-achievements" rows="2" class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-xs text-slate-800 focus:ring-2 focus:ring-indigo-500 outline-none resize-none" placeholder="e.g., First Prize (Winner) with ₹50,000 cash award, Best Innovation Trophy, Finalist (Top 5 teams)..."></textarea>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Form Submit Bar -->
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-xs flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="text-xs text-slate-500">
+            <i class="fa-solid fa-circle-check text-emerald-600 mr-1"></i>
+            Saved marks will be updated immediately in the institutional database and viewable on the Admin Dashboard.
+          </div>
+          <div class="flex items-center gap-3 w-full sm:w-auto">
+            <button type="button" onclick="loadProjectForMarksEntry(activeProject.id)" class="w-1/2 sm:w-auto px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 font-semibold text-xs transition">
+              Reset Form Values
+            </button>
+            <button type="submit" class="w-1/2 sm:w-auto px-6 py-2.5 rounded-xl bg-gradient-to-r from-sky-600 to-indigo-600 hover:from-sky-500 hover:to-indigo-500 text-white font-bold text-xs transition shadow-md shadow-sky-600/20 flex items-center justify-center gap-2">
+              <i class="fa-solid fa-cloud-arrow-up"></i>
+              <span>Save & Submit All Student Marks</span>
+            </button>
+          </div>
+        </div>
+
+      </form>
+
+    </div>
+
+  </main>
+
+  <!-- Institutional Footer -->
+  <footer class="bg-white border-t border-slate-200 mt-auto py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-500">
+      <div>
+        <strong>ADCETProject Hub</strong> &copy; 2026.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="shared.js?v=20261117_v19"></script>
+  <script src="marks.js?v=20261117_v19"></script>
+</body>
+</html>

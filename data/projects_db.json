@@ -1,0 +1,4871 @@
+[
+  {
+    "id": "PRJ-2026-CSE-001",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "Autonomous Edge-AI Drone Vision for Precision Crop Disease Detection",
+    "guideName": "Dr. Suresh K. Patil",
+    "guideEmail": "spatil@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Amit V. Patil",
+      "urn": "2023CS0001",
+      "email": "amitvpatil@adcet.in",
+      "mobile": "9822011200"
+    },
+    "teamMembers": [
+      {
+        "name": "Sneha R. Kulkarni",
+        "urn": "2023CS0002",
+        "email": "sneharkulkarni@adcet.in",
+        "mobile": "9822011201"
+      },
+      {
+        "name": "Rohan M. Deshmukh",
+        "urn": "2023CS0003",
+        "email": "rohanmdeshmukh@adcet.in",
+        "mobile": "9822011202"
+      },
+      {
+        "name": "Priya S. Shinde",
+        "urn": "2023CS0004",
+        "email": "priyasshinde@adcet.in",
+        "mobile": "9822011203"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO5",
+      "PO8",
+      "PO9",
+      "PO10"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p1_1",
+          "title": "Crop Disease Problem Formulation & Image Scoping",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p1_2",
+          "title": "Literature Review on Edge TPU Vision Architectures",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p1_3",
+          "title": "Edge Hardware Acceleration Pipeline Design",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p1_4",
+          "title": "Embedded Framework Implementation & Benchmarks",
+          "mappedOutcome": "PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO5"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p1_5",
+          "title": "Field Aerodynamic Testing & Team Collaboration",
+          "mappedOutcome": "PO8, PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO8",
+            "PO5"
+          ]
+        },
+        {
+          "id": "crit_p1_6",
+          "title": "Multi-spectral Sensor Integration (PSO1)",
+          "mappedOutcome": "PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p1_7",
+          "title": "Interim Technical Presentation & Drone Telemetry",
+          "mappedOutcome": "PO9",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO9"
+          ]
+        },
+        {
+          "id": "crit_p1_8",
+          "title": "Agri-Tech Field Deployment & Crop Impact (PSO2)",
+          "mappedOutcome": "PSO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO2"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p1_9",
+          "title": "Engineering Economics & Drone Bill of Materials",
+          "mappedOutcome": "PO10",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO10"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Dr. Suresh K. Patil",
+      "students": {
+        "2023CS0001": {
+          "name": "Amit V. Patil",
+          "urn": "2023CS0001",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p1_1": 4,
+            "crit_p1_2": 4,
+            "crit_p1_3": 4,
+            "crit_p1_4": 5,
+            "crit_p1_5": 4,
+            "crit_p1_6": 4,
+            "crit_p1_7": 4,
+            "crit_p1_8": 4,
+            "crit_p1_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 8.4,
+            "progress1": 8.4,
+            "progress2": 12.7,
+            "progress3": 12.7,
+            "report": 21.1
+          },
+          "vivaVoce": 21,
+          "totalMarks": 84
+        },
+        "2023CS0002": {
+          "name": "Sneha R. Kulkarni",
+          "urn": "2023CS0002",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p1_1": 5,
+            "crit_p1_2": 5,
+            "crit_p1_3": 5,
+            "crit_p1_4": 4,
+            "crit_p1_5": 5,
+            "crit_p1_6": 5,
+            "crit_p1_7": 5,
+            "crit_p1_8": 5,
+            "crit_p1_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 9.6,
+            "progress1": 9.6,
+            "progress2": 14.3,
+            "progress3": 14.3,
+            "report": 23.9
+          },
+          "vivaVoce": 24,
+          "totalMarks": 96
+        },
+        "2023CS0003": {
+          "name": "Rohan M. Deshmukh",
+          "urn": "2023CS0003",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p1_1": 5,
+            "crit_p1_2": 5,
+            "crit_p1_3": 5,
+            "crit_p1_4": 3,
+            "crit_p1_5": 5,
+            "crit_p1_6": 5,
+            "crit_p1_7": 5,
+            "crit_p1_8": 5,
+            "crit_p1_9": 3
+          },
+          "parameterMarks": {
+            "synopsis": 9.1,
+            "progress1": 9.1,
+            "progress2": 13.7,
+            "progress3": 13.7,
+            "report": 22.8
+          },
+          "vivaVoce": 23,
+          "totalMarks": 91
+        },
+        "2023CS0004": {
+          "name": "Priya S. Shinde",
+          "urn": "2023CS0004",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p1_1": 4,
+            "crit_p1_2": 4,
+            "crit_p1_3": 4,
+            "crit_p1_4": 3,
+            "crit_p1_5": 4,
+            "crit_p1_6": 4,
+            "crit_p1_7": 4,
+            "crit_p1_8": 4,
+            "crit_p1_9": 3
+          },
+          "parameterMarks": {
+            "synopsis": 7.6,
+            "progress1": 7.6,
+            "progress2": 11.3,
+            "progress3": 11.3,
+            "report": 18.9
+          },
+          "vivaVoce": 19,
+          "totalMarks": 76
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Developing low-latency deep neural network inference on resource-constrained embedded edge hardware aboard autonomous drones under dynamic illumination and severe aerodynamic turbulence, achieving real-time precision foliage disease classification without cloud dependency.",
+    "mappedSDGs": [
+      "SDG 2",
+      "SDG 9",
+      "SDG 13",
+      "SDG 15"
+    ],
+    "factorsConsidered": [
+      "Environment",
+      "Sustainability",
+      "Cost"
+    ],
+    "projectTypes": [
+      "Product",
+      "Application"
+    ],
+    "paperPublication": {
+      "hasPublication": "Yes",
+      "publicationType": "Conference",
+      "paperTitle": "Autonomous Edge-AI Drone Vision for Precision Crop Foliage Disease Detection",
+      "journalConferenceName": "IEEE International Conference on Autonomous Systems and Robotics (ICASR 2026)",
+      "status": "Published",
+      "doi": "10.1109/ICASR.2026.1049281"
+    },
+    "projectExhibition": {
+      "hasExhibition": "Yes",
+      "contestDetails": "Smart India Hackathon (SIH 2026) Hardware Edition & ADCET National Project Expo",
+      "achievements": "1st Runner Up (Cash Prize ₹75,000) & Best Agritech Innovation Trophy"
+    },
+    "submittedAt": "2026-11-16T10:00:00.000Z"
+  },
+  {
+    "id": "PRJ-2026-CSE-002",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "Decentralized Zero-Knowledge Healthcare Electronic Health Records System",
+    "guideName": "Prof. Manisha A. Joshi",
+    "guideEmail": "mjoshi@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Sanket D. Pawar",
+      "urn": "2023CS0005",
+      "email": "sanketdpawar@adcet.in",
+      "mobile": "9822011204"
+    },
+    "teamMembers": [
+      {
+        "name": "Pooja K. More",
+        "urn": "2023CS0006",
+        "email": "poojakmore@adcet.in",
+        "mobile": "9822011205"
+      },
+      {
+        "name": "Akash S. Chavan",
+        "urn": "2023CS0007",
+        "email": "akashschavan@adcet.in",
+        "mobile": "9822011206"
+      },
+      {
+        "name": "Neha V. Jadhav",
+        "urn": "2023CS0008",
+        "email": "nehavjadhav@adcet.in",
+        "mobile": "9822011207"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO4",
+      "PO6",
+      "PO7",
+      "PO9",
+      "PO11"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p2_1",
+          "title": "Cryptographic Threat Model & Zero-Knowledge Protocol Scoping",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p2_2",
+          "title": "Decentralized Storage & Smart Contract Architectural Analysis",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p2_3",
+          "title": "zk-SNARK Circuit Synthesis & Verification Pipeline",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p2_4",
+          "title": "Empirical Cryptographic Benchmarking & Gas Cost Investigation",
+          "mappedOutcome": "PO4",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO4"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p2_5",
+          "title": "HIPAA & GDPR Societal Healthcare Compliance",
+          "mappedOutcome": "PO6",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO6"
+          ]
+        },
+        {
+          "id": "crit_p2_6",
+          "title": "Patient Data Ownership Ethics & Audit Trails",
+          "mappedOutcome": "PO7",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO7"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p2_7",
+          "title": "Distributed Ledger Architecture & Security Audits (PSO1)",
+          "mappedOutcome": "PSO1, PO9",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1",
+            "PO9"
+          ]
+        },
+        {
+          "id": "crit_p2_8",
+          "title": "Peer-reviewed Research Presentation & Privacy Proofs",
+          "mappedOutcome": "PO9",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO9"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p2_9",
+          "title": "Continuous Cryptographic Evolution & Post-Quantum Readiness",
+          "mappedOutcome": "PO11",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO11"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Prof. Manisha A. Joshi",
+      "students": {
+        "2023CS0005": {
+          "name": "Sanket D. Pawar",
+          "urn": "2023CS0005",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p2_1": 4,
+            "crit_p2_2": 4,
+            "crit_p2_3": 4,
+            "crit_p2_4": 5,
+            "crit_p2_5": 5,
+            "crit_p2_6": 5,
+            "crit_p2_7": 4,
+            "crit_p2_8": 4,
+            "crit_p2_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 8.7,
+            "progress1": 8.7,
+            "progress2": 13,
+            "progress3": 13,
+            "report": 21.7
+          },
+          "vivaVoce": 22,
+          "totalMarks": 87
+        },
+        "2023CS0006": {
+          "name": "Pooja K. More",
+          "urn": "2023CS0006",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p2_1": 5,
+            "crit_p2_2": 5,
+            "crit_p2_3": 5,
+            "crit_p2_4": 4,
+            "crit_p2_5": 4,
+            "crit_p2_6": 4,
+            "crit_p2_7": 5,
+            "crit_p2_8": 5,
+            "crit_p2_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.3,
+            "progress1": 9.3,
+            "progress2": 14,
+            "progress3": 14,
+            "report": 23.3
+          },
+          "vivaVoce": 23,
+          "totalMarks": 93
+        },
+        "2023CS0007": {
+          "name": "Akash S. Chavan",
+          "urn": "2023CS0007",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p2_1": 5,
+            "crit_p2_2": 5,
+            "crit_p2_3": 5,
+            "crit_p2_4": 3,
+            "crit_p2_5": 5,
+            "crit_p2_6": 3,
+            "crit_p2_7": 5,
+            "crit_p2_8": 5,
+            "crit_p2_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.1,
+            "progress1": 9.1,
+            "progress2": 13.7,
+            "progress3": 13.7,
+            "report": 22.8
+          },
+          "vivaVoce": 23,
+          "totalMarks": 91
+        },
+        "2023CS0008": {
+          "name": "Neha V. Jadhav",
+          "urn": "2023CS0008",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p2_1": 4,
+            "crit_p2_2": 4,
+            "crit_p2_3": 4,
+            "crit_p2_4": 3,
+            "crit_p2_5": 3,
+            "crit_p2_6": 3,
+            "crit_p2_7": 4,
+            "crit_p2_8": 4,
+            "crit_p2_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 7.3,
+            "progress1": 7.3,
+            "progress2": 11,
+            "progress3": 11,
+            "report": 18.3
+          },
+          "vivaVoce": 18,
+          "totalMarks": 73
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Engineering non-interactive zero-knowledge cryptographic proofs (zk-SNARKs) on distributed ledger smart contracts to achieve provable patient data privacy, tamper-proof audit trails, and sub-second verification across multi-institutional federated healthcare nodes without exposing PHI.",
+    "mappedSDGs": [
+      "SDG 3",
+      "SDG 9",
+      "SDG 16"
+    ],
+    "factorsConsidered": [
+      "Safety",
+      "Ethics",
+      "Cost"
+    ],
+    "projectTypes": [
+      "Application",
+      "Product"
+    ],
+    "paperPublication": {
+      "hasPublication": "Yes",
+      "publicationType": "Journal",
+      "paperTitle": "Decentralized Zero-Knowledge Proofs for Verifiable EHR Interoperability",
+      "journalConferenceName": "Elsevier Journal of Information Security and Applications",
+      "status": "Accepted",
+      "doi": ""
+    },
+    "projectExhibition": {
+      "hasExhibition": "Yes",
+      "contestDetails": "ETHIndia Web3 Hackathon & National Level Innovation Showcase",
+      "achievements": "Top 10 Finalist & Best Healthcare Privacy Track Award"
+    },
+    "submittedAt": "2026-11-16T10:17:00.000Z"
+  },
+  {
+    "id": "PRJ-2026-CSE-003",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "Real-Time Embedded Vision for Industrial Bottling Defect Inspection",
+    "guideName": "Dr. Rajesh V. Sharma",
+    "guideEmail": "rsharma@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Vikram R. Mane",
+      "urn": "2023CS0009",
+      "email": "vikramrmane@adcet.in",
+      "mobile": "9822011208"
+    },
+    "teamMembers": [
+      {
+        "name": "Divya A. Kadam",
+        "urn": "2023CS0010",
+        "email": "divyaakadam@adcet.in",
+        "mobile": "9822011209"
+      },
+      {
+        "name": "Kunal P. Salunkhe",
+        "urn": "2023CS0011",
+        "email": "kunalpsalunkhe@adcet.in",
+        "mobile": "9822011210"
+      },
+      {
+        "name": "Aishwarya B. Shinde",
+        "urn": "2023CS0012",
+        "email": "aishwaryabshinde@adcet.in",
+        "mobile": "9822011211"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO5",
+      "PO6",
+      "PO8",
+      "PO10"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p3_1",
+          "title": "Optical Refraction & Sub-Millimeter Defect Problem Formulation",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p3_2",
+          "title": "High-Speed Conveyor Sensor Interfacing Requirements",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p3_3",
+          "title": "Deterministic Vision Actuator Trigger Pipeline",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p3_4",
+          "title": "Industrial OpenCV & Jetson Edge TensorRT Profiling",
+          "mappedOutcome": "PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO5"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p3_5",
+          "title": "Factory Floor Worker Safety & Hazard Compliance",
+          "mappedOutcome": "PO6, PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO6",
+            "PO5"
+          ]
+        },
+        {
+          "id": "crit_p3_6",
+          "title": "Industrial Real-Time Pipeline Integration (PSO1)",
+          "mappedOutcome": "PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p3_7",
+          "title": "Interdisciplinary Assembly Line Hardware Collaboration",
+          "mappedOutcome": "PO8",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO8"
+          ]
+        },
+        {
+          "id": "crit_p3_8",
+          "title": "Factory Quality Automation & Industry 4.0 Deployment (PSO2)",
+          "mappedOutcome": "PSO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO2"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p3_9",
+          "title": "Bottling Throughput ROI & Defect Mitigation Financials",
+          "mappedOutcome": "PO10",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO10"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Dr. Rajesh V. Sharma",
+      "students": {
+        "2023CS0009": {
+          "name": "Vikram R. Mane",
+          "urn": "2023CS0009",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p3_1": 4,
+            "crit_p3_2": 4,
+            "crit_p3_3": 4,
+            "crit_p3_4": 5,
+            "crit_p3_5": 5,
+            "crit_p3_6": 4,
+            "crit_p3_7": 4,
+            "crit_p3_8": 4,
+            "crit_p3_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 8.7,
+            "progress1": 8.7,
+            "progress2": 13,
+            "progress3": 13,
+            "report": 21.7
+          },
+          "vivaVoce": 22,
+          "totalMarks": 87
+        },
+        "2023CS0010": {
+          "name": "Divya A. Kadam",
+          "urn": "2023CS0010",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p3_1": 5,
+            "crit_p3_2": 5,
+            "crit_p3_3": 5,
+            "crit_p3_4": 4,
+            "crit_p3_5": 4,
+            "crit_p3_6": 5,
+            "crit_p3_7": 5,
+            "crit_p3_8": 5,
+            "crit_p3_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 9.3,
+            "progress1": 9.3,
+            "progress2": 14,
+            "progress3": 14,
+            "report": 23.3
+          },
+          "vivaVoce": 23,
+          "totalMarks": 93
+        },
+        "2023CS0011": {
+          "name": "Kunal P. Salunkhe",
+          "urn": "2023CS0011",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p3_1": 5,
+            "crit_p3_2": 5,
+            "crit_p3_3": 5,
+            "crit_p3_4": 3,
+            "crit_p3_5": 3,
+            "crit_p3_6": 5,
+            "crit_p3_7": 5,
+            "crit_p3_8": 5,
+            "crit_p3_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.1,
+            "progress1": 9.1,
+            "progress2": 13.7,
+            "progress3": 13.7,
+            "report": 22.8
+          },
+          "vivaVoce": 23,
+          "totalMarks": 91
+        },
+        "2023CS0012": {
+          "name": "Aishwarya B. Shinde",
+          "urn": "2023CS0012",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p3_1": 4,
+            "crit_p3_2": 4,
+            "crit_p3_3": 4,
+            "crit_p3_4": 3,
+            "crit_p3_5": 3,
+            "crit_p3_6": 4,
+            "crit_p3_7": 4,
+            "crit_p3_8": 4,
+            "crit_p3_9": 3
+          },
+          "parameterMarks": {
+            "synopsis": 7.3,
+            "progress1": 7.3,
+            "progress2": 11,
+            "progress3": 11,
+            "report": 18.3
+          },
+          "vivaVoce": 18,
+          "totalMarks": 73
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Formulating high-speed automated visual inspection algorithms processing 120 FPS industrial bottling conveyors with sub-millimeter defect detection, variable refraction challenges, and deterministic real-time hardware actuator triggers with zero false-pass tolerance.",
+    "mappedSDGs": [
+      "SDG 9",
+      "SDG 12"
+    ],
+    "factorsConsidered": [
+      "Safety",
+      "Cost"
+    ],
+    "projectTypes": [
+      "Product",
+      "Application"
+    ],
+    "submittedAt": "2026-11-16T10:34:00.000Z"
+  },
+  {
+    "id": "PRJ-2026-CSE-004",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "Multilingual Indic Voice-AI Banking Assistant for Rural Financial Inclusion",
+    "guideName": "Prof. Anita D. Kulkarni",
+    "guideEmail": "akulkarni@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Suraj G. Gaikwad",
+      "urn": "2023CS0013",
+      "email": "surajggaikwad@adcet.in",
+      "mobile": "9822011212"
+    },
+    "teamMembers": [
+      {
+        "name": "Tanvi M. Joshi",
+        "urn": "2023CS0014",
+        "email": "tanvimjoshi@adcet.in",
+        "mobile": "9822011213"
+      },
+      {
+        "name": "Abhishek S. Nalawade",
+        "urn": "2023CS0015",
+        "email": "abhisheksnalawade@adcet.in",
+        "mobile": "9822011214"
+      },
+      {
+        "name": "Pranali V. Sawant",
+        "urn": "2023CS0016",
+        "email": "pranalivsawant@adcet.in",
+        "mobile": "9822011215"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO4",
+      "PO6",
+      "PO9",
+      "PO11"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p4_1",
+          "title": "Low-Resource Dialect Acoustic Scoping & Problem Formulation",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p4_2",
+          "title": "Rural Marathi/Kannada Phoneme Error Analysis",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p4_3",
+          "title": "Conformer CTC Acoustic Neural Architecture Design",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p4_4",
+          "title": "Noise-Robust Voice Activity Detection Investigation",
+          "mappedOutcome": "PO4",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO4"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p4_5",
+          "title": "Rural Financial Inclusion & Digital Divide Mitigation",
+          "mappedOutcome": "PO6",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO6"
+          ]
+        },
+        {
+          "id": "crit_p4_6",
+          "title": "Voice Biometric Privacy & Banking Fraud Ethics",
+          "mappedOutcome": "PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p4_7",
+          "title": "Kiosk User Interface Demonstration & Field Trials",
+          "mappedOutcome": "PO9",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO9"
+          ]
+        },
+        {
+          "id": "crit_p4_8",
+          "title": "FinTech Cloud Microservice Deployment (PSO2)",
+          "mappedOutcome": "PSO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO2"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p4_9",
+          "title": "Open-Source Indic Speech Corpus & Lifelong Adaptation",
+          "mappedOutcome": "PO11",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO11"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Prof. Anita D. Kulkarni",
+      "students": {
+        "2023CS0013": {
+          "name": "Suraj G. Gaikwad",
+          "urn": "2023CS0013",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p4_1": 4,
+            "crit_p4_2": 4,
+            "crit_p4_3": 4,
+            "crit_p4_4": 5,
+            "crit_p4_5": 5,
+            "crit_p4_6": 4,
+            "crit_p4_7": 4,
+            "crit_p4_8": 4,
+            "crit_p4_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 8.4,
+            "progress1": 8.4,
+            "progress2": 12.7,
+            "progress3": 12.7,
+            "report": 21.1
+          },
+          "vivaVoce": 21,
+          "totalMarks": 84
+        },
+        "2023CS0014": {
+          "name": "Tanvi M. Joshi",
+          "urn": "2023CS0014",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p4_1": 5,
+            "crit_p4_2": 5,
+            "crit_p4_3": 5,
+            "crit_p4_4": 4,
+            "crit_p4_5": 4,
+            "crit_p4_6": 5,
+            "crit_p4_7": 5,
+            "crit_p4_8": 5,
+            "crit_p4_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.6,
+            "progress1": 9.6,
+            "progress2": 14.3,
+            "progress3": 14.3,
+            "report": 23.9
+          },
+          "vivaVoce": 24,
+          "totalMarks": 96
+        },
+        "2023CS0015": {
+          "name": "Abhishek S. Nalawade",
+          "urn": "2023CS0015",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p4_1": 5,
+            "crit_p4_2": 5,
+            "crit_p4_3": 5,
+            "crit_p4_4": 5,
+            "crit_p4_5": 5,
+            "crit_p4_6": 5,
+            "crit_p4_7": 5,
+            "crit_p4_8": 5,
+            "crit_p4_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 10,
+            "progress1": 10,
+            "progress2": 15,
+            "progress3": 15,
+            "report": 25
+          },
+          "vivaVoce": 25,
+          "totalMarks": 100
+        },
+        "2023CS0016": {
+          "name": "Pranali V. Sawant",
+          "urn": "2023CS0016",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p4_1": 3,
+            "crit_p4_2": 3,
+            "crit_p4_3": 3,
+            "crit_p4_4": 3,
+            "crit_p4_5": 3,
+            "crit_p4_6": 3,
+            "crit_p4_7": 3,
+            "crit_p4_8": 3,
+            "crit_p4_9": 3
+          },
+          "parameterMarks": {
+            "synopsis": 6,
+            "progress1": 6,
+            "progress2": 9,
+            "progress3": 9,
+            "report": 15
+          },
+          "vivaVoce": 15,
+          "totalMarks": 60
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Acoustic modeling and dialectal phoneme adaptation for low-resource Indic languages and code-switched rural vernaculars, handling high ambient acoustic noise in financial kiosks with sub-300ms transcription latency and dialect invariance.",
+    "mappedSDGs": [
+      "SDG 8",
+      "SDG 9",
+      "SDG 10"
+    ],
+    "factorsConsidered": [
+      "Ethics",
+      "Sustainability",
+      "Cost"
+    ],
+    "projectTypes": [
+      "Application",
+      "Research"
+    ],
+    "paperPublication": {
+      "hasPublication": "Yes",
+      "publicationType": "Conference",
+      "paperTitle": "Acoustic Adaptation of Whisper End-to-End Architectures for Low-Resource Marathi Dialects",
+      "journalConferenceName": "Interspeech 2026 Regional Language Processing Conference",
+      "status": "Presented",
+      "doi": ""
+    },
+    "projectExhibition": {
+      "hasExhibition": "Yes",
+      "contestDetails": "ADCET Annual TechFest & State Level Project Competition",
+      "achievements": "First Prize (Gold Medal) in AI & NLP Domain"
+    },
+    "submittedAt": "2026-11-16T11:51:00.000Z"
+  },
+  {
+    "id": "PRJ-2026-CSE-005",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "Graph Neural Network Online Threat Detection for Critical Microgrid SCADA",
+    "guideName": "Dr. Sandeep M. Deshmukh",
+    "guideEmail": "sdeshmukh@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Mayur K. Thorat",
+      "urn": "2023CS0017",
+      "email": "mayurkthorat@adcet.in",
+      "mobile": "9822011216"
+    },
+    "teamMembers": [
+      {
+        "name": "Anuja S. Ghadge",
+        "urn": "2023CS0018",
+        "email": "anujasghadge@adcet.in",
+        "mobile": "9822011217"
+      },
+      {
+        "name": "Omkar R. Jagtap",
+        "urn": "2023CS0019",
+        "email": "omkarrjagtap@adcet.in",
+        "mobile": "9822011218"
+      },
+      {
+        "name": "Shraddha D. Mohite",
+        "urn": "2023CS0020",
+        "email": "shraddhadmohite@adcet.in",
+        "mobile": "9822011219"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO4",
+      "PO5",
+      "PO6",
+      "PO7",
+      "PO8"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p5_1",
+          "title": "SCADA Topology Graph Formulation & Protocol Scoping",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p5_2",
+          "title": "Zero-Day APT Threat Modeling & Attack Graph Analysis",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p5_3",
+          "title": "Temporal Graph Convolutional Anomaly Engine Design",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p5_4",
+          "title": "Sub-Station Simulation & Packet Injection Investigation",
+          "mappedOutcome": "PO4",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO4"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p5_5",
+          "title": "PyTorch Geometric & Suricata IDS Modern Tool Harness",
+          "mappedOutcome": "PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO5"
+          ]
+        },
+        {
+          "id": "crit_p5_6",
+          "title": "Critical Infrastructure Resilience & Grid Safety",
+          "mappedOutcome": "PO6",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO6"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p5_7",
+          "title": "Network Security Operational Ethics & Forensics Protocol",
+          "mappedOutcome": "PO7",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO7"
+          ]
+        },
+        {
+          "id": "crit_p5_8",
+          "title": "SCADA Cloud Monitoring & AI Defense Integration (PSO1)",
+          "mappedOutcome": "PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p5_9",
+          "title": "Multi-Role Incident Response Team Workflow (PSO2)",
+          "mappedOutcome": "PO8",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO8"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Dr. Sandeep M. Deshmukh",
+      "students": {
+        "2023CS0017": {
+          "name": "Mayur K. Thorat",
+          "urn": "2023CS0017",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p5_1": 4,
+            "crit_p5_2": 4,
+            "crit_p5_3": 4,
+            "crit_p5_4": 5,
+            "crit_p5_5": 5,
+            "crit_p5_6": 5,
+            "crit_p5_7": 5,
+            "crit_p5_8": 4,
+            "crit_p5_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 8.9,
+            "progress1": 8.9,
+            "progress2": 13.3,
+            "progress3": 13.3,
+            "report": 22.2
+          },
+          "vivaVoce": 22,
+          "totalMarks": 89
+        },
+        "2023CS0018": {
+          "name": "Anuja S. Ghadge",
+          "urn": "2023CS0018",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p5_1": 5,
+            "crit_p5_2": 5,
+            "crit_p5_3": 5,
+            "crit_p5_4": 4,
+            "crit_p5_5": 4,
+            "crit_p5_6": 4,
+            "crit_p5_7": 4,
+            "crit_p5_8": 5,
+            "crit_p5_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.1,
+            "progress1": 9.1,
+            "progress2": 13.7,
+            "progress3": 13.7,
+            "report": 22.8
+          },
+          "vivaVoce": 23,
+          "totalMarks": 91
+        },
+        "2023CS0019": {
+          "name": "Omkar R. Jagtap",
+          "urn": "2023CS0019",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p5_1": 5,
+            "crit_p5_2": 5,
+            "crit_p5_3": 5,
+            "crit_p5_4": 5,
+            "crit_p5_5": 5,
+            "crit_p5_6": 5,
+            "crit_p5_7": 5,
+            "crit_p5_8": 5,
+            "crit_p5_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 10,
+            "progress1": 10,
+            "progress2": 15,
+            "progress3": 15,
+            "report": 25
+          },
+          "vivaVoce": 25,
+          "totalMarks": 100
+        },
+        "2023CS0020": {
+          "name": "Shraddha D. Mohite",
+          "urn": "2023CS0020",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p5_1": 4,
+            "crit_p5_2": 4,
+            "crit_p5_3": 4,
+            "crit_p5_4": 3,
+            "crit_p5_5": 3,
+            "crit_p5_6": 3,
+            "crit_p5_7": 3,
+            "crit_p5_8": 4,
+            "crit_p5_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 7.1,
+            "progress1": 7.1,
+            "progress2": 10.7,
+            "progress3": 10.7,
+            "report": 17.8
+          },
+          "vivaVoce": 18,
+          "totalMarks": 71
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Devising online graph neural network anomaly detection capable of continuous learning against polymorphic zero-day APT campaigns, automated firewall policy generation without disrupting mission-critical network throughput, and verifiable provenance tracking.",
+    "mappedSDGs": [
+      "SDG 7",
+      "SDG 9",
+      "SDG 11"
+    ],
+    "factorsConsidered": [
+      "Safety",
+      "Environment",
+      "Cost"
+    ],
+    "projectTypes": [
+      "Product",
+      "Research"
+    ],
+    "submittedAt": "2026-11-16T11:08:00.000Z"
+  },
+  {
+    "id": "PRJ-2026-CSE-006",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "Privacy-Preserving Federated Learning for Multi-Hospital Cancer Radiomics",
+    "guideName": "Dr. Prakash B. Ghorpade",
+    "guideEmail": "pghorpade@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Prathamesh B. Kamble",
+      "urn": "2023CS0021",
+      "email": "prathameshbkamble@adcet.in",
+      "mobile": "9822011220"
+    },
+    "teamMembers": [
+      {
+        "name": "Rutuja V. Patil",
+        "urn": "2023CS0022",
+        "email": "rutujavpatil@adcet.in",
+        "mobile": "9822011221"
+      },
+      {
+        "name": "Swapnil M. Shinde",
+        "urn": "2023CS0023",
+        "email": "swapnilmshinde@adcet.in",
+        "mobile": "9822011222"
+      },
+      {
+        "name": "Sayali A. Deshmukh",
+        "urn": "2023CS0024",
+        "email": "sayaliadeshmukh@adcet.in",
+        "mobile": "9822011223"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO4",
+      "PO6",
+      "PO7",
+      "PO11"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p6_1",
+          "title": "Non-IID Medical Radiomics & Differential Privacy Scoping",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p6_2",
+          "title": "Decentralized Optimization & Gradient Leakage Analysis",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p6_3",
+          "title": "FedProx with Dynamic Gradient Noise Architecture",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p6_4",
+          "title": "Multi-Center CT Scan Empirical Convergence Investigation",
+          "mappedOutcome": "PO4",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO4"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p6_5",
+          "title": "Oncology Diagnostic Accessibility for Tier-3 Hospitals",
+          "mappedOutcome": "PO6",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO6"
+          ]
+        },
+        {
+          "id": "crit_p6_6",
+          "title": "Patient Data Confidentiality & Medical Research Ethics",
+          "mappedOutcome": "PO7",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO7"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p6_7",
+          "title": "Secure Federated Cloud Nodes & Analytics (PSO1)",
+          "mappedOutcome": "PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p6_8",
+          "title": "Clinical Validation & Cross-Institutional Impact (PSO2)",
+          "mappedOutcome": "PSO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO2"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p6_9",
+          "title": "Adaptive Learning Protocols for Emerging Pathologies",
+          "mappedOutcome": "PO11",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO11"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Dr. Prakash B. Ghorpade",
+      "students": {
+        "2023CS0021": {
+          "name": "Prathamesh B. Kamble",
+          "urn": "2023CS0021",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p6_1": 4,
+            "crit_p6_2": 4,
+            "crit_p6_3": 4,
+            "crit_p6_4": 5,
+            "crit_p6_5": 5,
+            "crit_p6_6": 5,
+            "crit_p6_7": 4,
+            "crit_p6_8": 4,
+            "crit_p6_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 8.7,
+            "progress1": 8.7,
+            "progress2": 13,
+            "progress3": 13,
+            "report": 21.7
+          },
+          "vivaVoce": 22,
+          "totalMarks": 87
+        },
+        "2023CS0022": {
+          "name": "Rutuja V. Patil",
+          "urn": "2023CS0022",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p6_1": 5,
+            "crit_p6_2": 5,
+            "crit_p6_3": 5,
+            "crit_p6_4": 4,
+            "crit_p6_5": 4,
+            "crit_p6_6": 4,
+            "crit_p6_7": 5,
+            "crit_p6_8": 5,
+            "crit_p6_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.3,
+            "progress1": 9.3,
+            "progress2": 14,
+            "progress3": 14,
+            "report": 23.3
+          },
+          "vivaVoce": 23,
+          "totalMarks": 93
+        },
+        "2023CS0023": {
+          "name": "Swapnil M. Shinde",
+          "urn": "2023CS0023",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p6_1": 5,
+            "crit_p6_2": 5,
+            "crit_p6_3": 5,
+            "crit_p6_4": 3,
+            "crit_p6_5": 5,
+            "crit_p6_6": 5,
+            "crit_p6_7": 5,
+            "crit_p6_8": 5,
+            "crit_p6_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.6,
+            "progress1": 9.6,
+            "progress2": 14.3,
+            "progress3": 14.3,
+            "report": 23.9
+          },
+          "vivaVoce": 24,
+          "totalMarks": 96
+        },
+        "2023CS0024": {
+          "name": "Sayali A. Deshmukh",
+          "urn": "2023CS0024",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p6_1": 4,
+            "crit_p6_2": 4,
+            "crit_p6_3": 4,
+            "crit_p6_4": 3,
+            "crit_p6_5": 3,
+            "crit_p6_6": 3,
+            "crit_p6_7": 4,
+            "crit_p6_8": 4,
+            "crit_p6_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 7.3,
+            "progress1": 7.3,
+            "progress2": 11,
+            "progress3": 11,
+            "report": 18.3
+          },
+          "vivaVoce": 18,
+          "totalMarks": 73
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Designing differentially private federated optimization across heterogeneous medical PACS repositories with extreme class imbalance and non-IID computed tomography scans, preventing gradient inversion attacks while matching centralized diagnostic AUC.",
+    "mappedSDGs": [
+      "SDG 3",
+      "SDG 9",
+      "SDG 10"
+    ],
+    "factorsConsidered": [
+      "Ethics",
+      "Safety",
+      "Cost"
+    ],
+    "projectTypes": [
+      "Research",
+      "Application"
+    ],
+    "submittedAt": "2026-11-16T11:25:00.000Z"
+  },
+  {
+    "id": "PRJ-2026-CSE-007",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "TinyML Low-Power Vibration Anomaly Sensor for Wind Turbine Blades",
+    "guideName": "Prof. Sachin S. Patil",
+    "guideEmail": "sspatil@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Nikhil S. Kadam",
+      "urn": "2023CS0025",
+      "email": "nikhilskadam@adcet.in",
+      "mobile": "9822011224"
+    },
+    "teamMembers": [
+      {
+        "name": "Tejaswini R. More",
+        "urn": "2023CS0026",
+        "email": "tejaswinirmore@adcet.in",
+        "mobile": "9822011225"
+      },
+      {
+        "name": "Saurabh P. Pawar",
+        "urn": "2023CS0027",
+        "email": "saurabhppawar@adcet.in",
+        "mobile": "9822011226"
+      },
+      {
+        "name": "Aditi K. Chavan",
+        "urn": "2023CS0028",
+        "email": "aditikchavan@adcet.in",
+        "mobile": "9822011227"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO5",
+      "PO6",
+      "PO8",
+      "PO10"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p7_1",
+          "title": "Wind Turbine Blade Structural Mechanics & Vibration Scoping",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p7_2",
+          "title": "Composite Delamination Acoustic Wavelet Analysis",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p7_3",
+          "title": "8-bit Quantized Recurrent Neural Network Design",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p7_4",
+          "title": "Edge Impulse & ARM Cortex-M4 TinyML Profiling",
+          "mappedOutcome": "PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO5"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p7_5",
+          "title": "Clean Wind Energy Reliability & Catastrophic Failure Prevention",
+          "mappedOutcome": "PO6, PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO6",
+            "PO5"
+          ]
+        },
+        {
+          "id": "crit_p7_6",
+          "title": "Embedded IoT Sensor Mote Telemetry Integration (PSO1)",
+          "mappedOutcome": "PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p7_7",
+          "title": "Hardware-Firmware Joint Engineering Team Execution",
+          "mappedOutcome": "PO8",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO8"
+          ]
+        },
+        {
+          "id": "crit_p7_8",
+          "title": "Green Energy Infrastructure Lifecycle Optimization (PSO2)",
+          "mappedOutcome": "PSO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO2"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p7_9",
+          "title": "Predictive Maintenance Asset Payback Financial Analysis",
+          "mappedOutcome": "PO10",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO10"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Prof. Sachin S. Patil",
+      "students": {
+        "2023CS0025": {
+          "name": "Nikhil S. Kadam",
+          "urn": "2023CS0025",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p7_1": 4,
+            "crit_p7_2": 4,
+            "crit_p7_3": 4,
+            "crit_p7_4": 5,
+            "crit_p7_5": 5,
+            "crit_p7_6": 4,
+            "crit_p7_7": 4,
+            "crit_p7_8": 4,
+            "crit_p7_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 8.7,
+            "progress1": 8.7,
+            "progress2": 13,
+            "progress3": 13,
+            "report": 21.7
+          },
+          "vivaVoce": 22,
+          "totalMarks": 87
+        },
+        "2023CS0026": {
+          "name": "Tejaswini R. More",
+          "urn": "2023CS0026",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p7_1": 5,
+            "crit_p7_2": 5,
+            "crit_p7_3": 5,
+            "crit_p7_4": 4,
+            "crit_p7_5": 4,
+            "crit_p7_6": 5,
+            "crit_p7_7": 5,
+            "crit_p7_8": 5,
+            "crit_p7_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 9.3,
+            "progress1": 9.3,
+            "progress2": 14,
+            "progress3": 14,
+            "report": 23.3
+          },
+          "vivaVoce": 23,
+          "totalMarks": 93
+        },
+        "2023CS0027": {
+          "name": "Saurabh P. Pawar",
+          "urn": "2023CS0027",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p7_1": 5,
+            "crit_p7_2": 5,
+            "crit_p7_3": 5,
+            "crit_p7_4": 3,
+            "crit_p7_5": 3,
+            "crit_p7_6": 5,
+            "crit_p7_7": 5,
+            "crit_p7_8": 5,
+            "crit_p7_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.1,
+            "progress1": 9.1,
+            "progress2": 13.7,
+            "progress3": 13.7,
+            "report": 22.8
+          },
+          "vivaVoce": 23,
+          "totalMarks": 91
+        },
+        "2023CS0028": {
+          "name": "Aditi K. Chavan",
+          "urn": "2023CS0028",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p7_1": 4,
+            "crit_p7_2": 4,
+            "crit_p7_3": 4,
+            "crit_p7_4": 3,
+            "crit_p7_5": 3,
+            "crit_p7_6": 4,
+            "crit_p7_7": 4,
+            "crit_p7_8": 4,
+            "crit_p7_9": 3
+          },
+          "parameterMarks": {
+            "synopsis": 7.3,
+            "progress1": 7.3,
+            "progress2": 11,
+            "progress3": 11,
+            "report": 18.3
+          },
+          "vivaVoce": 18,
+          "totalMarks": 73
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Synthesizing ultra-low power quantized recurrent neural networks executing under 50 microwatts on energy-harvesting piezoelectric sensor motes to detect sub-surface composite delamination in rotating wind turbine blades.",
+    "mappedSDGs": [
+      "SDG 7",
+      "SDG 9",
+      "SDG 12",
+      "SDG 13"
+    ],
+    "factorsConsidered": [
+      "Environment",
+      "Sustainability",
+      "Safety",
+      "Cost"
+    ],
+    "projectTypes": [
+      "Product",
+      "Application"
+    ],
+    "submittedAt": "2026-11-16T12:42:00.000Z"
+  },
+  {
+    "id": "PRJ-2026-CSE-008",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "AI-Powered Assistive Smart Eyewear for Visually Impaired Spatial Navigation",
+    "guideName": "Prof. Sunita R. Jadhav",
+    "guideEmail": "sjadhav@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Digvijay S. Bhosale",
+      "urn": "2023CS0029",
+      "email": "digvijaysbhosale@adcet.in",
+      "mobile": "9822011228"
+    },
+    "teamMembers": [
+      {
+        "name": "Priyanka N. Yadav",
+        "urn": "2023CS0030",
+        "email": "priyankanyadav@adcet.in",
+        "mobile": "9822011229"
+      },
+      {
+        "name": "Aditya V. Mane",
+        "urn": "2023CS0031",
+        "email": "adityavmane@adcet.in",
+        "mobile": "9822011230"
+      },
+      {
+        "name": "Komal S. Salunkhe",
+        "urn": "2023CS0032",
+        "email": "komalssalunkhe@adcet.in",
+        "mobile": "9822011231"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO5",
+      "PO6",
+      "PO8",
+      "PO9"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p8_1",
+          "title": "Visual Impairment Spatial Geometry & Kinematic Scoping",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p8_2",
+          "title": "Pedestrian Dynamic Obstacle & Depth Trajectory Analysis",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p8_3",
+          "title": "Binaural 3D Audio & Tactile Feedback Subsystem Design",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p8_4",
+          "title": "YOLO-v8 Nano Embedded Quantization on Raspberry Pi Zero",
+          "mappedOutcome": "PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO5"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p8_5",
+          "title": "Universal Assistive Mobility & Public Space Accessibility",
+          "mappedOutcome": "PO6, PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO6",
+            "PO5"
+          ]
+        },
+        {
+          "id": "crit_p8_6",
+          "title": "Edge Computer Vision & Real-Time Sensors (PSO1)",
+          "mappedOutcome": "PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p8_7",
+          "title": "Human-Centered Assistive Device Team Prototyping",
+          "mappedOutcome": "PO8, PO9",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO8",
+            "PO9"
+          ]
+        },
+        {
+          "id": "crit_p8_8",
+          "title": "Ergonomic Assistive Product Validation (PSO2)",
+          "mappedOutcome": "PSO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO2"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p8_9",
+          "title": "Accessibility User Demonstration & Mobility Trial Report",
+          "mappedOutcome": "PO9",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO9"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Prof. Sunita R. Jadhav",
+      "students": {
+        "2023CS0029": {
+          "name": "Digvijay S. Bhosale",
+          "urn": "2023CS0029",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p8_1": 4,
+            "crit_p8_2": 4,
+            "crit_p8_3": 4,
+            "crit_p8_4": 5,
+            "crit_p8_5": 5,
+            "crit_p8_6": 4,
+            "crit_p8_7": 4,
+            "crit_p8_8": 4,
+            "crit_p8_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 8.4,
+            "progress1": 8.4,
+            "progress2": 12.7,
+            "progress3": 12.7,
+            "report": 21.1
+          },
+          "vivaVoce": 21,
+          "totalMarks": 84
+        },
+        "2023CS0030": {
+          "name": "Priyanka N. Yadav",
+          "urn": "2023CS0030",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p8_1": 5,
+            "crit_p8_2": 5,
+            "crit_p8_3": 5,
+            "crit_p8_4": 4,
+            "crit_p8_5": 4,
+            "crit_p8_6": 5,
+            "crit_p8_7": 5,
+            "crit_p8_8": 5,
+            "crit_p8_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.6,
+            "progress1": 9.6,
+            "progress2": 14.3,
+            "progress3": 14.3,
+            "report": 23.9
+          },
+          "vivaVoce": 24,
+          "totalMarks": 96
+        },
+        "2023CS0031": {
+          "name": "Aditya V. Mane",
+          "urn": "2023CS0031",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p8_1": 5,
+            "crit_p8_2": 5,
+            "crit_p8_3": 5,
+            "crit_p8_4": 5,
+            "crit_p8_5": 5,
+            "crit_p8_6": 5,
+            "crit_p8_7": 5,
+            "crit_p8_8": 5,
+            "crit_p8_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 10,
+            "progress1": 10,
+            "progress2": 15,
+            "progress3": 15,
+            "report": 25
+          },
+          "vivaVoce": 25,
+          "totalMarks": 100
+        },
+        "2023CS0032": {
+          "name": "Komal S. Salunkhe",
+          "urn": "2023CS0032",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p8_1": 3,
+            "crit_p8_2": 3,
+            "crit_p8_3": 3,
+            "crit_p8_4": 3,
+            "crit_p8_5": 3,
+            "crit_p8_6": 3,
+            "crit_p8_7": 3,
+            "crit_p8_8": 3,
+            "crit_p8_9": 3
+          },
+          "parameterMarks": {
+            "synopsis": 6,
+            "progress1": 6,
+            "progress2": 9,
+            "progress3": 9,
+            "report": 15
+          },
+          "vivaVoce": 15,
+          "totalMarks": 60
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Integrating spatial depth estimation, tactile audio feedback, and dynamic obstacle trajectory prediction into wearable low-weight smart glasses operating at 30 FPS with sub-meter localization in unmapped indoor and outdoor pedestrian environments.",
+    "mappedSDGs": [
+      "SDG 3",
+      "SDG 9",
+      "SDG 10",
+      "SDG 11"
+    ],
+    "factorsConsidered": [
+      "Safety",
+      "Ethics",
+      "Cost"
+    ],
+    "projectTypes": [
+      "Product",
+      "Application"
+    ],
+    "submittedAt": "2026-11-16T12:59:00.000Z"
+  },
+  {
+    "id": "PRJ-2026-CSE-009",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "Quantum Annealing Optimization for Dynamic Multi-Modal Urban Traffic Routing",
+    "guideName": "Dr. Vikas T. Shinde",
+    "guideEmail": "vshinde@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Rushikesh M. Patil",
+      "urn": "2023CS0033",
+      "email": "rushikeshmpatil@adcet.in",
+      "mobile": "9822011232"
+    },
+    "teamMembers": [
+      {
+        "name": "Gauri S. Kulkarni",
+        "urn": "2023CS0034",
+        "email": "gauriskulkarni@adcet.in",
+        "mobile": "9822011233"
+      },
+      {
+        "name": "Vaibhav D. Shinde",
+        "urn": "2023CS0035",
+        "email": "vaibhavdshinde@adcet.in",
+        "mobile": "9822011234"
+      },
+      {
+        "name": "Shweta R. Deshmukh",
+        "urn": "2023CS0036",
+        "email": "shwetardeshmukh@adcet.in",
+        "mobile": "9822011235"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO4",
+      "PO5",
+      "PO6",
+      "PO11"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p9_1",
+          "title": "Urban Graph Gridlock & QUBO Formulation Scoping",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p9_2",
+          "title": "Multi-Modal Commute Bottleneck & Congestion Analysis",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p9_3",
+          "title": "Hybrid Quantum-Classical Routing Algorithm Architecture",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p9_4",
+          "title": "D-Wave Ocean SDK Simulated Annealing Benchmark Trials",
+          "mappedOutcome": "PO4",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO4"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p9_5",
+          "title": "SUMO Microscopic Traffic Simulation Tool Usage",
+          "mappedOutcome": "PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO5"
+          ]
+        },
+        {
+          "id": "crit_p9_6",
+          "title": "Vehicle Emission Reduction & Sustainable Smart Transit",
+          "mappedOutcome": "PO6",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO6"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p9_7",
+          "title": "Big-Data Traffic Telemetry & Cloud Dispatch (PSO1)",
+          "mappedOutcome": "PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p9_8",
+          "title": "Intelligent Transportation Systems Implementation (PSO2)",
+          "mappedOutcome": "PSO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO2"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p9_9",
+          "title": "Scaling to Mega-City Metros & Emerging Quantum Frameworks",
+          "mappedOutcome": "PO11",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO11"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Dr. Vikas T. Shinde",
+      "students": {
+        "2023CS0033": {
+          "name": "Rushikesh M. Patil",
+          "urn": "2023CS0033",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p9_1": 4,
+            "crit_p9_2": 4,
+            "crit_p9_3": 4,
+            "crit_p9_4": 5,
+            "crit_p9_5": 5,
+            "crit_p9_6": 5,
+            "crit_p9_7": 4,
+            "crit_p9_8": 4,
+            "crit_p9_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 8.7,
+            "progress1": 8.7,
+            "progress2": 13,
+            "progress3": 13,
+            "report": 21.7
+          },
+          "vivaVoce": 22,
+          "totalMarks": 87
+        },
+        "2023CS0034": {
+          "name": "Gauri S. Kulkarni",
+          "urn": "2023CS0034",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p9_1": 5,
+            "crit_p9_2": 5,
+            "crit_p9_3": 5,
+            "crit_p9_4": 4,
+            "crit_p9_5": 4,
+            "crit_p9_6": 4,
+            "crit_p9_7": 5,
+            "crit_p9_8": 5,
+            "crit_p9_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.3,
+            "progress1": 9.3,
+            "progress2": 14,
+            "progress3": 14,
+            "report": 23.3
+          },
+          "vivaVoce": 23,
+          "totalMarks": 93
+        },
+        "2023CS0035": {
+          "name": "Vaibhav D. Shinde",
+          "urn": "2023CS0035",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p9_1": 5,
+            "crit_p9_2": 5,
+            "crit_p9_3": 5,
+            "crit_p9_4": 5,
+            "crit_p9_5": 3,
+            "crit_p9_6": 5,
+            "crit_p9_7": 5,
+            "crit_p9_8": 5,
+            "crit_p9_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.6,
+            "progress1": 9.6,
+            "progress2": 14.3,
+            "progress3": 14.3,
+            "report": 23.9
+          },
+          "vivaVoce": 24,
+          "totalMarks": 96
+        },
+        "2023CS0036": {
+          "name": "Shweta R. Deshmukh",
+          "urn": "2023CS0036",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p9_1": 4,
+            "crit_p9_2": 4,
+            "crit_p9_3": 4,
+            "crit_p9_4": 4,
+            "crit_p9_5": 3,
+            "crit_p9_6": 4,
+            "crit_p9_7": 4,
+            "crit_p9_8": 4,
+            "crit_p9_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 7.8,
+            "progress1": 7.8,
+            "progress2": 11.7,
+            "progress3": 11.7,
+            "report": 19.4
+          },
+          "vivaVoce": 19,
+          "totalMarks": 77
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Formulating Quadratic Unconstrained Binary Optimization (QUBO) models on hybrid quantum-classical solvers to alleviate urban congestion, dynamically synchronizing metro, bus, and autonomous vehicle fleets under stochastic peak demand and emergency gridlocks.",
+    "mappedSDGs": [
+      "SDG 9",
+      "SDG 11",
+      "SDG 13"
+    ],
+    "factorsConsidered": [
+      "Environment",
+      "Sustainability",
+      "Cost"
+    ],
+    "projectTypes": [
+      "Research",
+      "Application"
+    ],
+    "submittedAt": "2026-11-16T12:16:00.000Z"
+  },
+  {
+    "id": "PRJ-2026-CSE-010",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "Self-Sovereign Identity and Verifiable Credentials for Academic Degree Verification",
+    "guideName": "Prof. Mahesh P. Kadam",
+    "guideEmail": "mkadam@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Ganesh B. Gaikwad",
+      "urn": "2023CS0037",
+      "email": "ganeshbgaikwad@adcet.in",
+      "mobile": "9822011236"
+    },
+    "teamMembers": [
+      {
+        "name": "Madhuri K. Pawar",
+        "urn": "2023CS0038",
+        "email": "madhurikpawar@adcet.in",
+        "mobile": "9822011237"
+      },
+      {
+        "name": "Ajinkya S. More",
+        "urn": "2023CS0039",
+        "email": "ajinkyasmore@adcet.in",
+        "mobile": "9822011238"
+      },
+      {
+        "name": "Rupali V. Jadhav",
+        "urn": "2023CS0040",
+        "email": "rupalivjadhav@adcet.in",
+        "mobile": "9822011239"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO7",
+      "PO8",
+      "PO9",
+      "PO10"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p10_1",
+          "title": "Academic Credential Fraud & W3C DID Standard Scoping",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p10_2",
+          "title": "Selective Disclosure Cryptography & Revocation Analysis",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p10_3",
+          "title": "Ethereum Smart Contract & IPFS Metadata Architecture",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p10_4",
+          "title": "Zero-Knowledge Selective Disclosure Protocol Ethics",
+          "mappedOutcome": "PO7",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO7"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p10_5",
+          "title": "Institutional Issuer-Verifier Cross-Functional Teamwork",
+          "mappedOutcome": "PO8",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO8"
+          ]
+        },
+        {
+          "id": "crit_p10_6",
+          "title": "Decentralized Web3 Ledger & Crypto Security (PSO1)",
+          "mappedOutcome": "PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p10_7",
+          "title": "University Registrar Portal Usability & Interactive Demos",
+          "mappedOutcome": "PO9",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO9"
+          ]
+        },
+        {
+          "id": "crit_p10_8",
+          "title": "Secure Enterprise Identity Architecture (PSO2)",
+          "mappedOutcome": "PSO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO2"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p10_9",
+          "title": "Consortium Gas Cost Optimization & Verification Economics",
+          "mappedOutcome": "PO10",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO10"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Prof. Mahesh P. Kadam",
+      "students": {
+        "2023CS0037": {
+          "name": "Ganesh B. Gaikwad",
+          "urn": "2023CS0037",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p10_1": 5,
+            "crit_p10_2": 5,
+            "crit_p10_3": 5,
+            "crit_p10_4": 4,
+            "crit_p10_5": 5,
+            "crit_p10_6": 5,
+            "crit_p10_7": 5,
+            "crit_p10_8": 5,
+            "crit_p10_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 9.6,
+            "progress1": 9.6,
+            "progress2": 14.3,
+            "progress3": 14.3,
+            "report": 23.9
+          },
+          "vivaVoce": 24,
+          "totalMarks": 96
+        },
+        "2023CS0038": {
+          "name": "Madhuri K. Pawar",
+          "urn": "2023CS0038",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p10_1": 5,
+            "crit_p10_2": 5,
+            "crit_p10_3": 5,
+            "crit_p10_4": 5,
+            "crit_p10_5": 5,
+            "crit_p10_6": 5,
+            "crit_p10_7": 5,
+            "crit_p10_8": 5,
+            "crit_p10_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 10,
+            "progress1": 10,
+            "progress2": 15,
+            "progress3": 15,
+            "report": 25
+          },
+          "vivaVoce": 25,
+          "totalMarks": 100
+        },
+        "2023CS0039": {
+          "name": "Ajinkya S. More",
+          "urn": "2023CS0039",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p10_1": 4,
+            "crit_p10_2": 4,
+            "crit_p10_3": 4,
+            "crit_p10_4": 3,
+            "crit_p10_5": 4,
+            "crit_p10_6": 4,
+            "crit_p10_7": 4,
+            "crit_p10_8": 4,
+            "crit_p10_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 7.8,
+            "progress1": 7.8,
+            "progress2": 11.7,
+            "progress3": 11.7,
+            "report": 19.4
+          },
+          "vivaVoce": 19,
+          "totalMarks": 77
+        },
+        "2023CS0040": {
+          "name": "Rupali V. Jadhav",
+          "urn": "2023CS0040",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p10_1": 5,
+            "crit_p10_2": 5,
+            "crit_p10_3": 5,
+            "crit_p10_4": 3,
+            "crit_p10_5": 5,
+            "crit_p10_6": 5,
+            "crit_p10_7": 5,
+            "crit_p10_8": 5,
+            "crit_p10_9": 3
+          },
+          "parameterMarks": {
+            "synopsis": 9.1,
+            "progress1": 9.1,
+            "progress2": 13.7,
+            "progress3": 13.7,
+            "report": 22.8
+          },
+          "vivaVoce": 23,
+          "totalMarks": 91
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Architecting W3C-compliant Decentralized Identifiers (DIDs) and zero-knowledge selective credential disclosure on blockchain infrastructure, eliminating fraudulent degree verification delays while guaranteeing tamper-evident cryptographic provenance.",
+    "mappedSDGs": [
+      "SDG 4",
+      "SDG 9",
+      "SDG 16"
+    ],
+    "factorsConsidered": [
+      "Ethics",
+      "Safety",
+      "Cost"
+    ],
+    "projectTypes": [
+      "Application",
+      "Product"
+    ],
+    "submittedAt": "2026-11-16T13:33:00.000Z"
+  },
+  {
+    "id": "PRJ-2026-CSE-011",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "Automated Wildfire Spread Prediction Using Multi-Spectral Satellite Imagery & Physics-Informed NNs",
+    "guideName": "Dr. Amol B. Chavan",
+    "guideEmail": "achavan@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Harshad P. Thorat",
+      "urn": "2023CS0041",
+      "email": "harshadpthorat@adcet.in",
+      "mobile": "9822011240"
+    },
+    "teamMembers": [
+      {
+        "name": "Samruddhi M. Joshi",
+        "urn": "2023CS0042",
+        "email": "samruddhimjoshi@adcet.in",
+        "mobile": "9822011241"
+      },
+      {
+        "name": "Akshay S. Ghadge",
+        "urn": "2023CS0043",
+        "email": "akshaysghadge@adcet.in",
+        "mobile": "9822011242"
+      },
+      {
+        "name": "Kavita R. Nalawade",
+        "urn": "2023CS0044",
+        "email": "kavitarnalawade@adcet.in",
+        "mobile": "9822011243"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO4",
+      "PO5",
+      "PO6",
+      "PO11"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p11_1",
+          "title": "Wildfire Combustion Differential Equations & Spatial Scoping",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p11_2",
+          "title": "Sentinel-2 Thermal Band & Vegetation Moisture Analysis",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p11_3",
+          "title": "Physics-Informed Neural Network (PINN) Loss Architecture",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p11_4",
+          "title": "Historical Forest Fire Spread Empirical Validation",
+          "mappedOutcome": "PO4",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO4"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p11_5",
+          "title": "Google Earth Engine & PyTorch Geometric Modern Tool Usage",
+          "mappedOutcome": "PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO5"
+          ]
+        },
+        {
+          "id": "crit_p11_6",
+          "title": "Ecosystem Preservation & Wildland-Urban Safety",
+          "mappedOutcome": "PO6",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO6"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p11_7",
+          "title": "Satellite Spatial Analytics & Early Alert Cloud (PSO1)",
+          "mappedOutcome": "PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p11_8",
+          "title": "Disaster Management & Climate Resilience System (PSO2)",
+          "mappedOutcome": "PSO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO2"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p11_9",
+          "title": "Continuous Satellite Calibration & Climate Model Adaptation",
+          "mappedOutcome": "PO11",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO11"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Dr. Amol B. Chavan",
+      "students": {
+        "2023CS0041": {
+          "name": "Harshad P. Thorat",
+          "urn": "2023CS0041",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p11_1": 5,
+            "crit_p11_2": 5,
+            "crit_p11_3": 5,
+            "crit_p11_4": 4,
+            "crit_p11_5": 4,
+            "crit_p11_6": 4,
+            "crit_p11_7": 5,
+            "crit_p11_8": 5,
+            "crit_p11_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.3,
+            "progress1": 9.3,
+            "progress2": 14,
+            "progress3": 14,
+            "report": 23.3
+          },
+          "vivaVoce": 23,
+          "totalMarks": 93
+        },
+        "2023CS0042": {
+          "name": "Samruddhi M. Joshi",
+          "urn": "2023CS0042",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p11_1": 5,
+            "crit_p11_2": 5,
+            "crit_p11_3": 5,
+            "crit_p11_4": 5,
+            "crit_p11_5": 5,
+            "crit_p11_6": 5,
+            "crit_p11_7": 5,
+            "crit_p11_8": 5,
+            "crit_p11_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 10,
+            "progress1": 10,
+            "progress2": 15,
+            "progress3": 15,
+            "report": 25
+          },
+          "vivaVoce": 25,
+          "totalMarks": 100
+        },
+        "2023CS0043": {
+          "name": "Akshay S. Ghadge",
+          "urn": "2023CS0043",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p11_1": 4,
+            "crit_p11_2": 4,
+            "crit_p11_3": 4,
+            "crit_p11_4": 4,
+            "crit_p11_5": 4,
+            "crit_p11_6": 4,
+            "crit_p11_7": 4,
+            "crit_p11_8": 4,
+            "crit_p11_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 8,
+            "progress1": 8,
+            "progress2": 12,
+            "progress3": 12,
+            "report": 20
+          },
+          "vivaVoce": 20,
+          "totalMarks": 80
+        },
+        "2023CS0044": {
+          "name": "Kavita R. Nalawade",
+          "urn": "2023CS0044",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p11_1": 5,
+            "crit_p11_2": 5,
+            "crit_p11_3": 5,
+            "crit_p11_4": 5,
+            "crit_p11_5": 5,
+            "crit_p11_6": 5,
+            "crit_p11_7": 5,
+            "crit_p11_8": 5,
+            "crit_p11_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 10,
+            "progress1": 10,
+            "progress2": 15,
+            "progress3": 15,
+            "report": 25
+          },
+          "vivaVoce": 25,
+          "totalMarks": 100
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Coupling physics-informed neural network differential equations with multi-spectral satellite thermal bands and real-time anemometer telemetry to predict volatile wildfire spread boundaries with 94% spatial fidelity under erratic wind shear.",
+    "mappedSDGs": [
+      "SDG 11",
+      "SDG 13",
+      "SDG 15"
+    ],
+    "factorsConsidered": [
+      "Environment",
+      "Sustainability",
+      "Safety"
+    ],
+    "projectTypes": [
+      "Research",
+      "Application"
+    ],
+    "submittedAt": "2026-11-16T13:50:00.000Z"
+  },
+  {
+    "id": "PRJ-2026-CSE-012",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "Real-Time Sign Language Gesture-to-Speech Translation on Ultra-Low-Power Mobile NPU",
+    "guideName": "Prof. Pallavi K. Mohite",
+    "guideEmail": "pmohite@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Tushar V. Jagtap",
+      "urn": "2023CS0045",
+      "email": "tusharvjagtap@adcet.in",
+      "mobile": "9822011244"
+    },
+    "teamMembers": [
+      {
+        "name": "Pranjali S. Mohite",
+        "urn": "2023CS0046",
+        "email": "pranjalismohite@adcet.in",
+        "mobile": "9822011245"
+      },
+      {
+        "name": "Chetan B. Kamble",
+        "urn": "2023CS0047",
+        "email": "chetanbkamble@adcet.in",
+        "mobile": "9822011246"
+      },
+      {
+        "name": "Ashwini V. Patil",
+        "urn": "2023CS0048",
+        "email": "ashwinivpatil@adcet.in",
+        "mobile": "9822011247"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO5",
+      "PO6",
+      "PO8",
+      "PO9"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p12_1",
+          "title": "Indian Sign Language (ISL) Spatial Grammar & Scoping",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p12_2",
+          "title": "Continuous 3D Hand Skeletal Trajectory Error Analysis",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p12_3",
+          "title": "Spatial-Temporal GCN & CTC Phoneme Decoding Architecture",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p12_4",
+          "title": "MediaPipe & Snapdragon Neural Processing Engine (SNPE)",
+          "mappedOutcome": "PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO5"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p12_5",
+          "title": "Inclusive Communication for Hearing-Impaired Students",
+          "mappedOutcome": "PO6, PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO6",
+            "PO5"
+          ]
+        },
+        {
+          "id": "crit_p12_6",
+          "title": "Low-Latency Mobile AI Embedded Framework (PSO1)",
+          "mappedOutcome": "PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p12_7",
+          "title": "Deaf Community Co-Design & Collaborative Prototyping",
+          "mappedOutcome": "PO8, PO9",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO8",
+            "PO9"
+          ]
+        },
+        {
+          "id": "crit_p12_8",
+          "title": "Assistive Mobile Application Usability (PSO2)",
+          "mappedOutcome": "PSO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO2"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p12_9",
+          "title": "Bilateral Communication Trial & User Experience Documentation",
+          "mappedOutcome": "PO9",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO9"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Prof. Pallavi K. Mohite",
+      "students": {
+        "2023CS0045": {
+          "name": "Tushar V. Jagtap",
+          "urn": "2023CS0045",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p12_1": 5,
+            "crit_p12_2": 5,
+            "crit_p12_3": 5,
+            "crit_p12_4": 4,
+            "crit_p12_5": 4,
+            "crit_p12_6": 5,
+            "crit_p12_7": 5,
+            "crit_p12_8": 5,
+            "crit_p12_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.6,
+            "progress1": 9.6,
+            "progress2": 14.3,
+            "progress3": 14.3,
+            "report": 23.9
+          },
+          "vivaVoce": 24,
+          "totalMarks": 96
+        },
+        "2023CS0046": {
+          "name": "Pranjali S. Mohite",
+          "urn": "2023CS0046",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p12_1": 5,
+            "crit_p12_2": 5,
+            "crit_p12_3": 5,
+            "crit_p12_4": 5,
+            "crit_p12_5": 5,
+            "crit_p12_6": 5,
+            "crit_p12_7": 5,
+            "crit_p12_8": 5,
+            "crit_p12_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 10,
+            "progress1": 10,
+            "progress2": 15,
+            "progress3": 15,
+            "report": 25
+          },
+          "vivaVoce": 25,
+          "totalMarks": 100
+        },
+        "2023CS0047": {
+          "name": "Chetan B. Kamble",
+          "urn": "2023CS0047",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p12_1": 4,
+            "crit_p12_2": 4,
+            "crit_p12_3": 4,
+            "crit_p12_4": 4,
+            "crit_p12_5": 3,
+            "crit_p12_6": 4,
+            "crit_p12_7": 4,
+            "crit_p12_8": 4,
+            "crit_p12_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 7.8,
+            "progress1": 7.8,
+            "progress2": 11.7,
+            "progress3": 11.7,
+            "report": 19.4
+          },
+          "vivaVoce": 19,
+          "totalMarks": 77
+        },
+        "2023CS0048": {
+          "name": "Ashwini V. Patil",
+          "urn": "2023CS0048",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p12_1": 3,
+            "crit_p12_2": 3,
+            "crit_p12_3": 3,
+            "crit_p12_4": 5,
+            "crit_p12_5": 5,
+            "crit_p12_6": 3,
+            "crit_p12_7": 3,
+            "crit_p12_8": 3,
+            "crit_p12_9": 3
+          },
+          "parameterMarks": {
+            "synopsis": 6.9,
+            "progress1": 6.9,
+            "progress2": 10.3,
+            "progress3": 10.3,
+            "report": 17.2
+          },
+          "vivaVoce": 17,
+          "totalMarks": 69
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Compressing spatial-temporal graph convolutional networks for continuous 3D hand and facial landmark tracking onto smartphone NPUs, enabling zero-latency bilateral communication for deaf communities without cloud tethering.",
+    "mappedSDGs": [
+      "SDG 4",
+      "SDG 10",
+      "SDG 11"
+    ],
+    "factorsConsidered": [
+      "Ethics",
+      "Cost",
+      "Sustainability"
+    ],
+    "projectTypes": [
+      "Product",
+      "Application"
+    ],
+    "submittedAt": "2026-11-16T13:07:00.000Z"
+  },
+  {
+    "id": "PRJ-2026-CSE-013",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "Deep Reinforcement Learning for Energy-Efficient Hyper-Scale Cloud VM Consolidation",
+    "guideName": "Dr. Hemant S. Salunkhe",
+    "guideEmail": "hsalunkhe@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Kiran M. Shinde",
+      "urn": "2023CS0049",
+      "email": "kiranmshinde@adcet.in",
+      "mobile": "9822011248"
+    },
+    "teamMembers": [
+      {
+        "name": "Bhagyashree A. Deshmukh",
+        "urn": "2023CS0050",
+        "email": "bhagyashreeadeshmukh@adcet.in",
+        "mobile": "9822011249"
+      },
+      {
+        "name": "Rohit S. Kadam",
+        "urn": "2023CS0051",
+        "email": "rohitskadam@adcet.in",
+        "mobile": "9822011250"
+      },
+      {
+        "name": "Pallavi R. More",
+        "urn": "2023CS0052",
+        "email": "pallavirmore@adcet.in",
+        "mobile": "9822011251"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO4",
+      "PO5",
+      "PO10",
+      "PO11"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p13_1",
+          "title": "Cloud Server Heat Transfer & Markov Decision Process Scoping",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p13_2",
+          "title": "Workload Spike Analysis & SLA Violation Modeling",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p13_3",
+          "title": "Multi-Agent Deep Q-Network Migration Policy Design",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p13_4",
+          "title": "CloudSim Plus Workload Trace Empirical Investigation",
+          "mappedOutcome": "PO4",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO4"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p13_5",
+          "title": "Ray RLlib & Kubernetes Kube-Scheduler Integration",
+          "mappedOutcome": "PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO5"
+          ]
+        },
+        {
+          "id": "crit_p13_6",
+          "title": "Cloud Telemetry & Real-Time Distributed Systems (PSO1)",
+          "mappedOutcome": "PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p13_7",
+          "title": "Data Center Electricity Cost & PUE Financial Optimization",
+          "mappedOutcome": "PO10",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO10"
+          ]
+        },
+        {
+          "id": "crit_p13_8",
+          "title": "Sustainable Green Cloud Infrastructure Implementation (PSO2)",
+          "mappedOutcome": "PSO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO2"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p13_9",
+          "title": "Hyperscale Dynamic Workload Lifelong Policy Adaptation",
+          "mappedOutcome": "PO11",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO11"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Dr. Hemant S. Salunkhe",
+      "students": {
+        "2023CS0049": {
+          "name": "Kiran M. Shinde",
+          "urn": "2023CS0049",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p13_1": 5,
+            "crit_p13_2": 5,
+            "crit_p13_3": 5,
+            "crit_p13_4": 4,
+            "crit_p13_5": 4,
+            "crit_p13_6": 5,
+            "crit_p13_7": 4,
+            "crit_p13_8": 5,
+            "crit_p13_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.3,
+            "progress1": 9.3,
+            "progress2": 14,
+            "progress3": 14,
+            "report": 23.3
+          },
+          "vivaVoce": 23,
+          "totalMarks": 93
+        },
+        "2023CS0050": {
+          "name": "Bhagyashree A. Deshmukh",
+          "urn": "2023CS0050",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p13_1": 5,
+            "crit_p13_2": 5,
+            "crit_p13_3": 5,
+            "crit_p13_4": 5,
+            "crit_p13_5": 5,
+            "crit_p13_6": 5,
+            "crit_p13_7": 5,
+            "crit_p13_8": 5,
+            "crit_p13_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 10,
+            "progress1": 10,
+            "progress2": 15,
+            "progress3": 15,
+            "report": 25
+          },
+          "vivaVoce": 25,
+          "totalMarks": 100
+        },
+        "2023CS0051": {
+          "name": "Rohit S. Kadam",
+          "urn": "2023CS0051",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p13_1": 4,
+            "crit_p13_2": 4,
+            "crit_p13_3": 4,
+            "crit_p13_4": 4,
+            "crit_p13_5": 3,
+            "crit_p13_6": 4,
+            "crit_p13_7": 4,
+            "crit_p13_8": 4,
+            "crit_p13_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 7.8,
+            "progress1": 7.8,
+            "progress2": 11.7,
+            "progress3": 11.7,
+            "report": 19.4
+          },
+          "vivaVoce": 19,
+          "totalMarks": 77
+        },
+        "2023CS0052": {
+          "name": "Pallavi R. More",
+          "urn": "2023CS0052",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p13_1": 5,
+            "crit_p13_2": 5,
+            "crit_p13_3": 5,
+            "crit_p13_4": 5,
+            "crit_p13_5": 5,
+            "crit_p13_6": 5,
+            "crit_p13_7": 3,
+            "crit_p13_8": 5,
+            "crit_p13_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.6,
+            "progress1": 9.6,
+            "progress2": 14.3,
+            "progress3": 14.3,
+            "report": 23.9
+          },
+          "vivaVoce": 24,
+          "totalMarks": 96
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Engineering multi-agent deep Q-networks for proactive live virtual machine migration in multi-tenant data centers, minimizing carbon kilowatt footprint and thermal hotspot degradation while strictly preserving SLA latencies.",
+    "mappedSDGs": [
+      "SDG 7",
+      "SDG 9",
+      "SDG 12",
+      "SDG 13"
+    ],
+    "factorsConsidered": [
+      "Environment",
+      "Sustainability",
+      "Cost"
+    ],
+    "projectTypes": [
+      "Research",
+      "Application"
+    ],
+    "submittedAt": "2026-11-16T14:24:00.000Z"
+  },
+  {
+    "id": "PRJ-2026-CSE-014",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "Smart Aquaponics IoT Ecosystem with Closed-Loop Bio-Nutrient Feedback Automation",
+    "guideName": "Prof. Snehal V. Desai",
+    "guideEmail": "sdesai@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Vinayak P. Pawar",
+      "urn": "2023CS0053",
+      "email": "vinayakppawar@adcet.in",
+      "mobile": "9822011252"
+    },
+    "teamMembers": [
+      {
+        "name": "Deepali K. Chavan",
+        "urn": "2023CS0054",
+        "email": "deepalikchavan@adcet.in",
+        "mobile": "9822011253"
+      },
+      {
+        "name": "Amey S. Bhosale",
+        "urn": "2023CS0055",
+        "email": "ameysbhosale@adcet.in",
+        "mobile": "9822011254"
+      },
+      {
+        "name": "Monika N. Yadav",
+        "urn": "2023CS0056",
+        "email": "monikanyadav@adcet.in",
+        "mobile": "9822011255"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO5",
+      "PO6",
+      "PO8",
+      "PO10"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p14_1",
+          "title": "Nitrifying Bacteria Dynamics & Water Chemistry Scoping",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p14_2",
+          "title": "Fish Biomass Dissolved Oxygen Error Analysis",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p14_3",
+          "title": "Closed-Loop PID Peristaltic Dosing System Architecture",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p14_4",
+          "title": "ESP32 LoRaWAN & Grafana Microservice Sensor Pipeline",
+          "mappedOutcome": "PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO5"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p14_5",
+          "title": "Zero-Waste Urban Agriculture & Freshwater Conservation",
+          "mappedOutcome": "PO6, PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO6",
+            "PO5"
+          ]
+        },
+        {
+          "id": "crit_p14_6",
+          "title": "Smart IoT Firmware & Multi-Sensor Telemetry (PSO1)",
+          "mappedOutcome": "PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p14_7",
+          "title": "Agri-Bio & Software Engineering Team Synergy",
+          "mappedOutcome": "PO8",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO8"
+          ]
+        },
+        {
+          "id": "crit_p14_8",
+          "title": "Commercial Urban Farm Deployment & Crop Yields (PSO2)",
+          "mappedOutcome": "PSO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO2"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p14_9",
+          "title": "Vertical Aquaponic Capital Investment & Yield ROI",
+          "mappedOutcome": "PO10",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO10"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Prof. Snehal V. Desai",
+      "students": {
+        "2023CS0053": {
+          "name": "Vinayak P. Pawar",
+          "urn": "2023CS0053",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p14_1": 5,
+            "crit_p14_2": 5,
+            "crit_p14_3": 5,
+            "crit_p14_4": 4,
+            "crit_p14_5": 4,
+            "crit_p14_6": 5,
+            "crit_p14_7": 5,
+            "crit_p14_8": 5,
+            "crit_p14_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 9.3,
+            "progress1": 9.3,
+            "progress2": 14,
+            "progress3": 14,
+            "report": 23.3
+          },
+          "vivaVoce": 23,
+          "totalMarks": 93
+        },
+        "2023CS0054": {
+          "name": "Deepali K. Chavan",
+          "urn": "2023CS0054",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p14_1": 5,
+            "crit_p14_2": 5,
+            "crit_p14_3": 5,
+            "crit_p14_4": 5,
+            "crit_p14_5": 5,
+            "crit_p14_6": 5,
+            "crit_p14_7": 5,
+            "crit_p14_8": 5,
+            "crit_p14_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 10,
+            "progress1": 10,
+            "progress2": 15,
+            "progress3": 15,
+            "report": 25
+          },
+          "vivaVoce": 25,
+          "totalMarks": 100
+        },
+        "2023CS0055": {
+          "name": "Amey S. Bhosale",
+          "urn": "2023CS0055",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p14_1": 4,
+            "crit_p14_2": 4,
+            "crit_p14_3": 4,
+            "crit_p14_4": 4,
+            "crit_p14_5": 4,
+            "crit_p14_6": 4,
+            "crit_p14_7": 4,
+            "crit_p14_8": 4,
+            "crit_p14_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 8,
+            "progress1": 8,
+            "progress2": 12,
+            "progress3": 12,
+            "report": 20
+          },
+          "vivaVoce": 20,
+          "totalMarks": 80
+        },
+        "2023CS0056": {
+          "name": "Monika N. Yadav",
+          "urn": "2023CS0056",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p14_1": 5,
+            "crit_p14_2": 5,
+            "crit_p14_3": 5,
+            "crit_p14_4": 5,
+            "crit_p14_5": 5,
+            "crit_p14_6": 5,
+            "crit_p14_7": 5,
+            "crit_p14_8": 5,
+            "crit_p14_9": 3
+          },
+          "parameterMarks": {
+            "synopsis": 9.6,
+            "progress1": 9.6,
+            "progress2": 14.3,
+            "progress3": 14.3,
+            "report": 23.9
+          },
+          "vivaVoce": 24,
+          "totalMarks": 96
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Designing distributed sensor mesh and automated dosing actuators governed by predictive bio-chemical balance algorithms, recycling 98% water and optimizing nitrogen-ammonia conversions for sustainable urban vertical agriculture.",
+    "mappedSDGs": [
+      "SDG 2",
+      "SDG 6",
+      "SDG 12",
+      "SDG 14"
+    ],
+    "factorsConsidered": [
+      "Environment",
+      "Sustainability",
+      "Cost"
+    ],
+    "projectTypes": [
+      "Product",
+      "Application"
+    ],
+    "submittedAt": "2026-11-16T14:41:00.000Z"
+  },
+  {
+    "id": "PRJ-2026-CSE-015",
+    "academicYear": "2026-27",
+    "semester": "Odd",
+    "department": "Computer Science and Engineering",
+    "projectTitle": "Zero-Day Malware Binary Disassembly and Behavioral Heuristic Sandbox via Transformers",
+    "guideName": "Dr. Nitin R. Bhosale",
+    "guideEmail": "nbhosale@adcet.in",
+    "memberCount": 4,
+    "leader": {
+      "name": "Chinmay V. Mane",
+      "urn": "2023CS0057",
+      "email": "chinmayvmane@adcet.in",
+      "mobile": "9822011256"
+    },
+    "teamMembers": [
+      {
+        "name": "Shital S. Salunkhe",
+        "urn": "2023CS0058",
+        "email": "shitalssalunkhe@adcet.in",
+        "mobile": "9822011257"
+      },
+      {
+        "name": "Yogesh M. Patil",
+        "urn": "2023CS0059",
+        "email": "yogeshmpatil@adcet.in",
+        "mobile": "9822011258"
+      },
+      {
+        "name": "Manasi S. Kulkarni",
+        "urn": "2023CS0060",
+        "email": "manasiskulkarni@adcet.in",
+        "mobile": "9822011259"
+      }
+    ],
+    "mappedPOs": [
+      "PO1",
+      "PO2",
+      "PO3",
+      "PO4",
+      "PO5",
+      "PO7",
+      "PO9",
+      "PO11"
+    ],
+    "mappedPSOs": [
+      "PSO1",
+      "PSO2"
+    ],
+    "rubrics": {
+      "synopsis": [
+        {
+          "id": "crit_p15_1",
+          "title": "x86/ARM Binary Obfuscation & Heuristic Sandboxing Scoping",
+          "mappedOutcome": "PO1, PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO1",
+            "PO2"
+          ]
+        },
+        {
+          "id": "crit_p15_2",
+          "title": "Kernel Syscall Graph Pattern & Evasion Technique Analysis",
+          "mappedOutcome": "PO2",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO2"
+          ]
+        }
+      ],
+      "progress1": [
+        {
+          "id": "crit_p15_3",
+          "title": "Transformer Assembly Attention & Bytecode Pipeline Design",
+          "mappedOutcome": "PO3, PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO3",
+            "PSO1"
+          ]
+        },
+        {
+          "id": "crit_p15_4",
+          "title": "Live Zero-Day Sample Sandbox Execution Investigation",
+          "mappedOutcome": "PO4",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO4"
+          ]
+        }
+      ],
+      "progress2": [
+        {
+          "id": "crit_p15_5",
+          "title": "Ghidra Decompiler & Cuckoo Sandbox Modern Tool Usage",
+          "mappedOutcome": "PO5",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO5"
+          ]
+        },
+        {
+          "id": "crit_p15_6",
+          "title": "Responsible Vulnerability Disclosure & Ethical Forensics",
+          "mappedOutcome": "PO7",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO7"
+          ]
+        }
+      ],
+      "progress3": [
+        {
+          "id": "crit_p15_7",
+          "title": "Automated CERT Threat Bulletin Generation & Demos",
+          "mappedOutcome": "PO9",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO9"
+          ]
+        },
+        {
+          "id": "crit_p15_8",
+          "title": "Enterprise Cyber Defense & Threat Intelligence (PSO1)",
+          "mappedOutcome": "PSO1",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PSO1"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "id": "crit_p15_9",
+          "title": "Polymorphic Malware Mutation Lifelong Tracking Models (PSO2)",
+          "mappedOutcome": "PO11",
+          "scale": {
+            "1": "Inadequate / minimal technical execution.",
+            "2": "Developing / requires significant improvements.",
+            "3": "Satisfactory / meets baseline criteria.",
+            "4": "Proficient / strong execution and validation.",
+            "5": "Exemplary / exceeds engineering standards."
+          },
+          "mappedOutcomes": [
+            "PO11"
+          ]
+        }
+      ]
+    },
+    "evaluationMarks": {
+      "evaluatedAt": "2026-11-16T11:00:00.000Z",
+      "evaluatedBy": "Dr. Nitin R. Bhosale",
+      "students": {
+        "2023CS0057": {
+          "name": "Chinmay V. Mane",
+          "urn": "2023CS0057",
+          "isLeader": true,
+          "criteriaScores": {
+            "crit_p15_1": 5,
+            "crit_p15_2": 5,
+            "crit_p15_3": 5,
+            "crit_p15_4": 4,
+            "crit_p15_5": 4,
+            "crit_p15_6": 4,
+            "crit_p15_7": 5,
+            "crit_p15_8": 5,
+            "crit_p15_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.3,
+            "progress1": 9.3,
+            "progress2": 14,
+            "progress3": 14,
+            "report": 23.3
+          },
+          "vivaVoce": 23,
+          "totalMarks": 93
+        },
+        "2023CS0058": {
+          "name": "Shital S. Salunkhe",
+          "urn": "2023CS0058",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p15_1": 5,
+            "crit_p15_2": 5,
+            "crit_p15_3": 5,
+            "crit_p15_4": 5,
+            "crit_p15_5": 5,
+            "crit_p15_6": 5,
+            "crit_p15_7": 5,
+            "crit_p15_8": 5,
+            "crit_p15_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 10,
+            "progress1": 10,
+            "progress2": 15,
+            "progress3": 15,
+            "report": 25
+          },
+          "vivaVoce": 25,
+          "totalMarks": 100
+        },
+        "2023CS0059": {
+          "name": "Yogesh M. Patil",
+          "urn": "2023CS0059",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p15_1": 4,
+            "crit_p15_2": 4,
+            "crit_p15_3": 4,
+            "crit_p15_4": 4,
+            "crit_p15_5": 3,
+            "crit_p15_6": 4,
+            "crit_p15_7": 4,
+            "crit_p15_8": 4,
+            "crit_p15_9": 4
+          },
+          "parameterMarks": {
+            "synopsis": 7.8,
+            "progress1": 7.8,
+            "progress2": 11.7,
+            "progress3": 11.7,
+            "report": 19.4
+          },
+          "vivaVoce": 19,
+          "totalMarks": 77
+        },
+        "2023CS0060": {
+          "name": "Manasi S. Kulkarni",
+          "urn": "2023CS0060",
+          "isLeader": false,
+          "criteriaScores": {
+            "crit_p15_1": 5,
+            "crit_p15_2": 5,
+            "crit_p15_3": 5,
+            "crit_p15_4": 5,
+            "crit_p15_5": 5,
+            "crit_p15_6": 3,
+            "crit_p15_7": 5,
+            "crit_p15_8": 5,
+            "crit_p15_9": 5
+          },
+          "parameterMarks": {
+            "synopsis": 9.6,
+            "progress1": 9.6,
+            "progress2": 14.3,
+            "progress3": 14.3,
+            "report": 23.9
+          },
+          "vivaVoce": 24,
+          "totalMarks": 96
+        }
+      }
+    },
+    "isComplexProblem": "Yes",
+    "problemDefinition": "Training attention-based intermediate representation disassembly models to deobfuscate polymorphic rootkits, reconstructing dynamic API control-flow graphs in isolated kernel sandboxes with sub-second threat classification.",
+    "mappedSDGs": [
+      "SDG 9",
+      "SDG 16"
+    ],
+    "factorsConsidered": [
+      "Safety",
+      "Ethics",
+      "Cost"
+    ],
+    "projectTypes": [
+      "Research",
+      "Application"
+    ],
+    "submittedAt": "2026-11-16T14:58:00.000Z"
+  }
+]

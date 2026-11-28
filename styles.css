@@ -1,0 +1,123 @@
+/* Custom styles to enhance Tailwind styling */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Checkbox Card Custom Effects */
+.checkbox-card {
+  transition: all 0.15s ease-in-out;
+}
+.checkbox-card:hover {
+  border-color: #38bdf8;
+  background-color: #f8fafc;
+}
+.checkbox-card input:checked ~ .indicator {
+  border-color: #0284c7;
+  background-color: #0284c7;
+  color: white;
+}
+
+/* Subtle Pulsing for status */
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+.pulse-subtle {
+  animation: pulse-subtle 2s infinite ease-in-out;
+}
+
+/* Print specific styles for view modal and PDF Report */
+@media screen {
+  #print-container {
+    display: none !important;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 8mm 10mm;
+  }
+
+  /* Completely exclude everything outside #print-container from the print layout */
+  body > *:not(#print-container) {
+    display: none !important;
+  }
+
+  html, body {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    overflow: visible !important;
+  }
+
+  #print-container {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    visibility: visible !important;
+    overflow: visible !important;
+  }
+
+  #print-container * {
+    visibility: visible !important;
+  }
+
+  /* Universal print hides */
+  button, .no-print {
+    display: none !important;
+  }
+
+  /* Ensure background colors for checkboxes and table print */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  table {
+    page-break-inside: auto;
+    width: 100% !important;
+    border-collapse: collapse !important;
+  }
+
+  tr {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+
+  thead {
+    display: table-header-group !important;
+  }
+
+  .avoid-page-break {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+}

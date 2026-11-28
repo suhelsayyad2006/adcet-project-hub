@@ -1,0 +1,22 @@
+{
+  "name": "adcet-project-hub",
+  "version": "1.0.0",
+  "description": "ADCET Project Hub - Capstone Project Registration, OBE Rubrics & Attainment Analytics Portal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "obe",
+    "nba",
+    "capstone",
+    "rubrics",
+    "attainment",
+    "adcet"
+  ],
+  "author": "ADCET",
+  "license": "ISC"
+}
