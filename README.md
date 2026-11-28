@@ -41,7 +41,7 @@ The application is split into standalone, isolated pages with zero cross-navigat
 - Dynamically populated based on the chosen branch across all 10 engineering disciplines.
 
 ### 4. Admin Dashboard
-- **Password Access Control:** Secured with `Adcet@123`.
+- **Password Access Control:** Secured with password
 - **Real-Time Filtering & Search:** Filter by Academic Year, Semester, and Department. Search across Group ID, Title, Guide Name, Student Name, and URN.
 - **CSV Export:** Complete data download in Excel-ready format.
 - **View Modal:** Full team credentials and complete Rubric Matrix inspection with single-record print functionality.
@@ -53,4 +53,4 @@ The application is split into standalone, isolated pages with zero cross-navigat
 ## 🚀 Access Details
 - **Project Registration Form:** [http://localhost:8000/index.html](http://localhost:8000/index.html)
 - **Student Marks Entry Portal:** [http://localhost:8000/marks-entry.html](http://localhost:8000/marks-entry.html)
-- **Admin Dashboard:** [http://localhost:8000/dashboard.html](http://localhost:8000/dashboard.html) *(Password: `Adcet@123`)*
+- **Admin Dashboard:** [http://localhost:8000/dashboard.html](http://localhost:8000/dashboard.html)
