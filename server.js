@@ -178,6 +178,8 @@ const server = http.createServer((req, res) => {
     relativePath = '/dashboard.html';
   } else if (relativePath === '/marks-entry') {
     relativePath = '/marks-entry.html';
+  } else if (relativePath === '/hod-dashboard') {
+    relativePath = '/hod-dashboard.html';
   }
 
   const safePath = path.normalize(path.join(ROOT_DIR, relativePath));

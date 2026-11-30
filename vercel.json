@@ -3,6 +3,7 @@
   "rewrites": [
     { "source": "/", "destination": "/index.html" },
     { "source": "/dashboard", "destination": "/dashboard.html" },
-    { "source": "/marks-entry", "destination": "/marks-entry.html" }
+    { "source": "/marks-entry", "destination": "/marks-entry.html" },
+    { "source": "/hod-dashboard", "destination": "/hod-dashboard.html" }
   ]
 }
